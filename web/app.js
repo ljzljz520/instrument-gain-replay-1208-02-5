@@ -3,6 +3,11 @@ import { FrameScheduler } from '/src/render-scheduler.js';
 import { GEARS, buildStaircaseBytes } from '/src/staircase.js';
 import { evaluateAllStaircaseGroups } from '/src/accuracy.js';
 import {
+  LEGACY_RECORD_SIZE,
+  buildLegacyArchiveBytes,
+  verifyLegacyCertAgainstPaper,
+} from '/src/legacy-certs.js';
+import {
   formatRaw,
   formatScale,
   formatStreamTime,
@@ -36,6 +41,13 @@ let speed = 1;
 let latencySamples = [];
 let demoRunId = 0;
 let flashTimer = 0;
+
+let legacyEngine = null;
+let legacyPaper = null;
+let legacyReports = new Map();
+let legacySelected = null;
+let cadenceTimers = [];
+let cadenceAudio = null;
 
 const scheduler = new FrameScheduler({
   render: () => {
@@ -125,6 +137,20 @@ function bindStaticControls() {
     if (!button) return;
     seekTo(Number(button.dataset.ts), { flash: true });
   });
+
+  $('legacyImportBtn').addEventListener('click', () => {
+    importLegacyCerts().catch((error) => {
+      setLegacyStatus(`导入失败：${error.message}`, 'idle');
+      $('legacyImportBtn').disabled = false;
+    });
+  });
+  const legacyListClick = (event) => {
+    const button = event.target.closest('.legacy-cert[data-cert]');
+    if (!button) return;
+    selectLegacyCert(Number(button.dataset.cert));
+  };
+  $('legacySignedList').addEventListener('click', legacyListClick);
+  $('legacyPendingList').addEventListener('click', legacyListClick);
 
   const timeline = $('timeline');
   let dragging = false;
@@ -691,6 +717,231 @@ function setStatus(text, kind = 'idle') {
   const element = $('streamStatus');
   element.textContent = text;
   element.className = `pill status-${kind}`;
+}
+
+function setLegacyStatus(text, kind = 'idle') {
+  const element = $('legacyStatus');
+  element.textContent = text;
+  element.className = `pill status-${kind}`;
+}
+
+async function importLegacyCerts() {
+  const button = $('legacyImportBtn');
+  button.disabled = true;
+  stopCadencePlayback();
+  setLegacyStatus('迁读中：校准字段分页送达…', 'demo');
+  try {
+    if (!legacyPaper) {
+      const response = await fetch('/fixtures/legacy-certs.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error(`无法加载旧证夹具：HTTP ${response.status}`);
+      const fixtureDocument = await response.json();
+      legacyPaper = fixtureDocument.certs;
+    }
+    await sleep(30);
+
+    legacyEngine = new ReplayEngine();
+    const startedAt = performance.now();
+    const bytes = buildLegacyArchiveBytes(legacyPaper, { pageSize: 12 });
+    legacyEngine.feed(bytes);
+    const elapsedMs = performance.now() - startedAt;
+
+    legacyReports = new Map(legacyPaper.map((paper) => {
+      const decoded = legacyEngine.getLegacyCert(paper.certNumber);
+      const report = decoded
+        ? verifyLegacyCertAgainstPaper(decoded, paper)
+        : { certNumber: paper.certNumber, passed: false, missing: true, maxError: Number.POSITIVE_INFINITY };
+      return [paper.certNumber, report];
+    }));
+
+    renderLegacyLists();
+    renderLegacySummary(elapsedMs);
+    const firstSigned = legacyEngine.listSignedLegacyCerts()[0];
+    if (firstSigned) selectLegacyCert(firstSigned.certNumber);
+    setLegacyStatus(`已导入 ${legacyEngine.legacyCerts.size} 张 · 整箱复开 ${elapsedMs.toFixed(0)} ms`, 'running');
+  } finally {
+    button.disabled = false;
+  }
+}
+
+function renderLegacyLists() {
+  const signed = legacyEngine.listSignedLegacyCerts();
+  const pending = legacyEngine.listPendingLegacyCerts();
+  $('legacySignedCount').textContent = String(signed.length);
+  $('legacyPendingCount').textContent = String(pending.length);
+  $('legacySignedList').innerHTML = signed.map((cert) => legacyCertButtonHtml(cert)).join('');
+  $('legacyPendingList').innerHTML = pending.map((cert) => legacyCertButtonHtml(cert, true)).join('');
+}
+
+function legacyCertButtonHtml(cert, pending = false) {
+  const report = legacyReports.get(cert.certNumber);
+  const mark = pending ? '待核' : (report?.passed ? '✓' : '✗');
+  const markClass = pending ? 'verify-pending' : (report?.passed ? 'verify-ok' : 'verify-bad');
+  const gearText = cert.gear === null ? '档位待核' : (GEARS[cert.gear]?.code ?? `G${cert.gear}`);
+  return `<button type="button" class="legacy-cert ${pending ? 'pending' : ''}" data-cert="${cert.certNumber}">
+    <span>${cert.certId} · ${cert.machineCode}</span>
+    <span class="cert-gear">${gearText}</span>
+    <span class="${markClass}">${mark}</span>
+  </button>`;
+}
+
+function renderLegacySummary(elapsedMs) {
+  const reports = [...legacyReports.values()];
+  const passed = reports.filter((report) => report.passed).length;
+  const maxError = reports.reduce((max, report) => Math.max(max, report.maxError ?? 0), 0);
+  const reopenOk = elapsedMs < 3000;
+  $('legacyReopen').innerHTML = `整箱复开 <strong class="${reopenOk ? 'ok' : 'bad'}">${elapsedMs.toFixed(1)} ms</strong> · 四核预算 &lt; 3000 ms`;
+  const verifyOk = passed === reports.length;
+  $('legacyVerify').innerHTML = `逐张核对 <strong class="${verifyOk ? 'ok' : 'bad'}">${passed}/${reports.length} 通过</strong> · 最大误差 ${maxError.toExponential(2)} · 限末位一格`;
+}
+
+function selectLegacyCert(certNumber) {
+  stopCadencePlayback();
+  legacySelected = certNumber;
+  document.querySelectorAll('.legacy-cert[data-cert]').forEach((element) => {
+    element.classList.toggle('active', Number(element.dataset.cert) === certNumber);
+  });
+  renderLegacyDetail(certNumber);
+}
+
+function formatIssuedAt(ms) {
+  const date = new Date(ms);
+  const pad = (value) => String(value).padStart(2, '0');
+  return `${date.getUTCFullYear()}-${pad(date.getUTCMonth() + 1)}-${pad(date.getUTCDate())} ${pad(date.getUTCHours())}:${pad(date.getUTCMinutes())} UTC`;
+}
+
+function hexDump(bytes) {
+  return [...bytes].map((byte, index) =>
+    `${byte.toString(16).padStart(2, '0')}${(index + 1) % 16 === 0 ? '\n' : ' '}`).join('');
+}
+
+function renderLegacyDetail(certNumber) {
+  const detail = $('legacyDetail');
+  const paper = legacyPaper?.find((cert) => cert.certNumber === certNumber);
+  const decoded = legacyEngine?.getLegacyCert(certNumber);
+  if (!paper || !decoded) {
+    detail.innerHTML = '<span class="muted">未找到该证书的档案。</span>';
+    return;
+  }
+  const report = legacyReports.get(certNumber);
+  const gearText = paper.gear === null
+    ? '档位不明 · 待核'
+    : `${GEARS[paper.gear]?.code ?? `G${paper.gear}`} · ${GEARS[paper.gear]?.label ?? ''}`;
+  const verifyText = report?.passed
+    ? `通过 · 最大误差 ${report.maxError.toExponential(2)}（≤ 末位一格）`
+    : '未通过';
+  detail.innerHTML = `
+    <dl class="legacy-fields">
+      <div><dt>证号</dt><dd>${paper.certId}</dd></div>
+      <div><dt>机号</dt><dd>${paper.machineCode}</dd></div>
+      <div><dt>签发时间</dt><dd>${formatIssuedAt(paper.issuedAtMs)}</dd></div>
+      <div><dt>签发档位</dt><dd>${gearText}</dd></div>
+      <div><dt>gain（纸证）</dt><dd>${paper.gain}</dd></div>
+      <div><dt>offset（纸证）</dt><dd>${paper.offset}</dd></div>
+      <div><dt>原档</dt><dd>${LEGACY_RECORD_SIZE} B · ${decoded.pageCount} 页送达</dd></div>
+      <div><dt>逐张核对</dt><dd class="${report?.passed ? 'verify-ok' : 'verify-bad'}">${verifyText}</dd></div>
+    </dl>
+    <div class="table-wrap legacy-measured-wrap">
+      <table class="legacy-measured">
+        <thead><tr><th>级</th><th>原始读数</th><th>实测值</th><th>节拍 ms</th></tr></thead>
+        <tbody>
+          ${paper.measured.map((point, index) => `
+            <tr id="legacy-row-${index}">
+              <td>${point.step + 1}</td>
+              <td>${formatRaw(point.raw)}</td>
+              <td>${point.standard}</td>
+              <td>${point.cadenceMs}</td>
+            </tr>`).join('')}
+        </tbody>
+      </table>
+    </div>
+    <details class="legacy-hex">
+      <summary>签发原档 hex（${LEGACY_RECORD_SIZE} B，分页重组后留存）</summary>
+      <pre>${hexDump(decoded.archiveBytes)}</pre>
+    </details>
+    <div class="legacy-beat-bar">
+      <button id="legacyBeatBtn" class="btn tiny accent" type="button">回听检定节拍</button>
+      <span id="legacyBeatStatus" class="muted">待回听 · 9 拍按签发时节律回放</span>
+    </div>
+  `;
+  $('legacyBeatBtn').addEventListener('click', () => playLegacyCadence(certNumber));
+}
+
+function playLegacyCadence(certNumber) {
+  stopCadencePlayback();
+  const paper = legacyPaper?.find((cert) => cert.certNumber === certNumber);
+  if (!paper) return;
+  const status = $('legacyBeatStatus');
+  if (!status) return;
+
+  let audio = null;
+  try {
+    const AudioContextClass = window.AudioContext ?? window.webkitAudioContext;
+    if (AudioContextClass) {
+      audio = new AudioContextClass();
+      audio.resume?.();
+      cadenceAudio = audio;
+    }
+  } catch {
+    audio = null;
+  }
+
+  const points = paper.measured;
+  status.textContent = `回听检定节拍中… 0/${points.length} 拍`;
+  points.forEach((point, index) => {
+    cadenceTimers.push(setTimeout(() => {
+      beatTick(audio, index);
+      highlightLegacyRow(index);
+      status.textContent = `回听检定节拍中… ${index + 1}/${points.length} 拍`;
+    }, point.cadenceMs));
+  });
+  const lastOffset = points[points.length - 1].cadenceMs;
+  cadenceTimers.push(setTimeout(() => {
+    status.textContent = `回听完成 · ${points.length} 拍`;
+    clearLegacyRowHighlight();
+  }, lastOffset + 260));
+}
+
+function beatTick(audio, index) {
+  if (!audio) return;
+  try {
+    const oscillator = audio.createOscillator();
+    const gain = audio.createGain();
+    const at = audio.currentTime;
+    oscillator.type = 'sine';
+    oscillator.frequency.value = 660 + index * 55;
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.exponentialRampToValueAtTime(0.22, at + 0.012);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.16);
+    oscillator.connect(gain).connect(audio.destination);
+    oscillator.start(at);
+    oscillator.stop(at + 0.18);
+  } catch {
+    // 无声设备上仅保留可视节拍
+  }
+}
+
+function highlightLegacyRow(index) {
+  clearLegacyRowHighlight();
+  $('legacy-row-' + index)?.classList.add('beat-active');
+}
+
+function clearLegacyRowHighlight() {
+  document.querySelectorAll('.legacy-measured tbody tr.beat-active')
+    .forEach((row) => row.classList.remove('beat-active'));
+}
+
+function stopCadencePlayback() {
+  cadenceTimers.forEach((timer) => clearTimeout(timer));
+  cadenceTimers = [];
+  if (cadenceAudio) {
+    cadenceAudio.close?.().catch(() => {});
+    cadenceAudio = null;
+  }
+  clearLegacyRowHighlight();
+  const status = $('legacyBeatStatus');
+  if (status && status.textContent.includes('回听检定节拍中')) {
+    status.textContent = '待回听 · 9 拍按签发时节律回放';
+  }
 }
 
 init().catch((error) => {

@@ -1,10 +1,11 @@
-import { ByteStreamParser, concatBytes } from './protocol.js';
+import { ByteStreamParser, FrameType, concatBytes } from './protocol.js';
 import {
   Calibration,
   decodeCalChunkPayload,
   decodeCalibrationDeclaration,
 } from './calibration.js';
 import { decodeRangeEventPayload, decodeSamplePayload } from './codec.js';
+import { decodeLegacyCertRecord } from './legacy-certs.js';
 import { GEARS, RAW_FULL_SCALE, INSTRUMENTS } from './staircase.js';
 
 export class ReplayEngine {
@@ -14,6 +15,9 @@ export class ReplayEngine {
     this.instruments = new Map();
     this.calibrations = new Map();
     this.assemblers = new Map();
+    this.legacyCerts = new Map();
+    this.legacyAssemblers = new Map();
+    this.legacyEvents = [];
     this.switches = [];
     this.rangeEvents = [];
     this.calibrationEvents = [];
@@ -65,6 +69,9 @@ export class ReplayEngine {
     this.instruments.clear();
     this.calibrations.clear();
     this.assemblers.clear();
+    this.legacyCerts.clear();
+    this.legacyAssemblers.clear();
+    this.legacyEvents = [];
     this.switches = [];
     this.rangeEvents = [];
     this.calibrationEvents = [];
@@ -106,6 +113,10 @@ export class ReplayEngine {
   }
 
   #handleFrame(frame) {
+    if (frame.type === FrameType.LEGACY_CERT_CHUNK) {
+      this.#handleLegacyChunk(frame);
+      return;
+    }
     const state = this.#instrument(frame.instrumentId);
     switch (frame.type) {
       case 1:
@@ -283,6 +294,114 @@ export class ReplayEngine {
     this.emit(event);
   }
 
+  #handleLegacyChunk(frame) {
+    let chunk;
+    try {
+      chunk = decodeCalChunkPayload(frame.payload);
+    } catch (error) {
+      this.#recordError({ reason: error.message, offset: frame.seq });
+      return;
+    }
+    if (chunk.chunkIndex >= chunk.chunkCount) {
+      this.#recordError({
+        reason: 'legacy cert page index out of range',
+        declId: chunk.declId,
+      });
+      return;
+    }
+    const key = `legacy:${chunk.declId}`;
+    let assembly = this.legacyAssemblers.get(key);
+    if (!assembly) {
+      assembly = {
+        declId: chunk.declId,
+        gear: chunk.gear,
+        chunkCount: chunk.chunkCount,
+        chunks: new Map(),
+        received: 0,
+        startedAt: this.now(),
+      };
+      this.legacyAssemblers.set(key, assembly);
+    }
+    if (assembly.chunkCount !== chunk.chunkCount || assembly.gear !== chunk.gear) {
+      this.#recordError({ reason: 'inconsistent legacy cert page header', key });
+      this.legacyAssemblers.delete(key);
+      return;
+    }
+    if (!assembly.chunks.has(chunk.chunkIndex)) {
+      assembly.chunks.set(chunk.chunkIndex, chunk.data);
+      assembly.received += 1;
+    }
+
+    if (assembly.received < assembly.chunkCount) return;
+
+    const ordered = [];
+    for (let index = 0; index < assembly.chunkCount; index += 1) {
+      const part = assembly.chunks.get(index);
+      if (!part) {
+        this.#recordError({ reason: 'legacy cert assembly missing page', key, index });
+        return;
+      }
+      ordered.push(part);
+    }
+
+    let record;
+    const archiveBytes = concatBytes(ordered);
+    try {
+      record = decodeLegacyCertRecord(archiveBytes);
+    } catch (error) {
+      this.legacyAssemblers.delete(key);
+      this.#recordError({ reason: error.message, key });
+      return;
+    }
+    if (record.gearByte !== assembly.gear) {
+      this.legacyAssemblers.delete(key);
+      this.#recordError({ reason: 'legacy cert gear mismatch', key });
+      return;
+    }
+
+    const completedAt = this.now();
+    const cert = {
+      ...record,
+      source: 'legacy-archive',
+      declId: chunk.declId,
+      pageCount: assembly.chunkCount,
+      archiveBytes,
+      receivedAt: completedAt,
+    };
+    this.legacyCerts.set(record.certNumber, cert);
+    this.legacyAssemblers.delete(key);
+
+    const event = {
+      kind: 'legacy-cert',
+      cert,
+      declId: chunk.declId,
+      certNumber: record.certNumber,
+      machineNumber: record.machineNumber,
+      gear: record.gear,
+      pageCount: assembly.chunkCount,
+      frameTsMs: frame.tsMs,
+      completedAt,
+    };
+    this.legacyEvents.push(event);
+    this.emit(event);
+  }
+
+  getLegacyCert(certNumber) {
+    return this.legacyCerts.get(Number(certNumber)) ?? null;
+  }
+
+  listLegacyCerts() {
+    return [...this.legacyCerts.values()].sort((a, b) => a.certNumber - b.certNumber);
+  }
+
+  listSignedLegacyCerts() {
+    return this.listLegacyCerts().filter((cert) => cert.gear !== null);
+  }
+
+  listPendingLegacyCerts() {
+    return this.listLegacyCerts().filter((cert) => cert.gear === null);
+  }
+
   getInstrumentView(id) {
     const state = this.instruments.get(Number(id));
     if (!state) return null;
@@ -353,6 +472,7 @@ export class ReplayEngine {
       samples: [...this.instruments.values()].reduce((sum, state) => sum + state.samples.length, 0),
       switches: this.switches.length,
       calibrations: this.calibrationEvents.length,
+      legacyCerts: this.legacyCerts.size,
       corruptFrames: this.parser.corruptFrames,
       errors: this.errors.length,
     };

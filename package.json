@@ -9,6 +9,7 @@
     "generate:fixtures": "node tools/generate-fixtures.mjs",
     "test": "node --test tests/*.test.js",
     "bench:smoke": "node tools/benchmark-latency.mjs --duration-ms 5000 --mode all",
+    "bench:legacy": "BENCH_AFFINITY=0,1,2,3 taskset -c 0,1,2,3 node tools/benchmark-legacy.mjs",
     "verify:browser": "node tools/verify-browser.mjs",
     "bench:byte": "BENCH_AFFINITY=0,1 taskset -c 0,1 node tools/benchmark-latency.mjs --duration-ms 600000 --mode byte",
     "bench:burst": "BENCH_AFFINITY=0,1 taskset -c 0,1 node tools/benchmark-latency.mjs --duration-ms 600000 --mode burst",

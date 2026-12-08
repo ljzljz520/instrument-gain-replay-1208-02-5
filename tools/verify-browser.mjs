@@ -1,5 +1,9 @@
 import { createRequire } from 'node:module';
 import { writeFileSync } from 'node:fs';
+import { LEGACY_CERT_COUNT, LEGACY_PENDING_CERT_NUMBERS } from '../src/legacy-certs.js';
+
+const EXPECTED_SIGNED = LEGACY_CERT_COUNT - LEGACY_PENDING_CERT_NUMBERS.length;
+const EXPECTED_PENDING = LEGACY_PENDING_CERT_NUMBERS.length;
 
 const require = createRequire(import.meta.url);
 const playwrightPath = process.env.PLAYWRIGHT_PATH ?? '/tmp/gain-ui-check/node_modules/playwright';
@@ -108,6 +112,42 @@ try {
   await page.waitForTimeout(500);
   const demoState = await readState();
 
+  await page.click('#legacyImportBtn');
+  await page.waitForFunction(
+    () => document.getElementById('legacyStatus')?.textContent.includes('已导入'),
+    null,
+    { timeout: 15_000 },
+  );
+  await page.waitForFunction(
+    (expected) => document.querySelectorAll('#legacySignedList .legacy-cert').length === expected.signed
+      && document.querySelectorAll('#legacyPendingList .legacy-cert').length === expected.pending,
+    { signed: EXPECTED_SIGNED, pending: EXPECTED_PENDING },
+    { timeout: 10_000 },
+  );
+  const legacyState = await page.evaluate(() => ({
+    signed: [...document.querySelectorAll('#legacySignedList .legacy-cert')].map((el) => el.dataset.cert),
+    pending: [...document.querySelectorAll('#legacyPendingList .legacy-cert')].map((el) => el.dataset.cert),
+    reopen: document.getElementById('legacyReopen')?.textContent ?? '',
+    verify: document.getElementById('legacyVerify')?.textContent ?? '',
+    status: document.getElementById('legacyStatus')?.textContent ?? '',
+  }));
+
+  await page.locator('#legacySignedList .legacy-cert').first().click();
+  await page.waitForTimeout(250);
+  const legacyDetailText = await page.evaluate(() =>
+    document.getElementById('legacyDetail')?.textContent ?? '');
+
+  await page.click('#legacyBeatBtn');
+  await page.waitForFunction(
+    () => document.getElementById('legacyBeatStatus')?.textContent.includes('回听完成'),
+    null,
+    { timeout: 10_000 },
+  );
+  const legacyBeatText = await page.evaluate(() =>
+    document.getElementById('legacyBeatStatus')?.textContent ?? '');
+
+  const reopenMs = Number(/([\d.]+)\s*ms/.exec(legacyState.reopen)?.[1] ?? Number.NaN);
+
   await page.screenshot({ path: screenshotPath, fullPage: true });
 
   const checks = {
@@ -129,6 +169,16 @@ try {
     demoSynchronizedChip: demoState.synchronizedChips === 1,
     demoCalLogs2: demoState.calLogEntries === 2,
     demoLatencyVisible: demoState.latency.p99 !== '—',
+    legacyImported: legacyState.status.includes('已导入')
+      && legacyState.signed.length === EXPECTED_SIGNED
+      && legacyState.pending.length === EXPECTED_PENDING,
+    legacyPendingDisjoint: !legacyState.pending.some((id) => legacyState.signed.includes(id)),
+    legacyVerifyAllPass: legacyState.verify.includes(`${LEGACY_CERT_COUNT}/${LEGACY_CERT_COUNT}`),
+    legacyReopenUnder3s: Number.isFinite(reopenMs) && reopenMs < 3000,
+    legacyDetailShowsArchive: legacyDetailText.includes('签发档位')
+      && legacyDetailText.includes('LC-')
+      && legacyDetailText.includes('页送达'),
+    legacyBeatCompleted: legacyBeatText.includes('回听完成'),
   };
 
   result = {
@@ -140,6 +190,8 @@ try {
     markerState: { clock: markerState.clock },
     activeSwitchChip,
     demoState,
+    legacyState: { ...legacyState, reopenMs },
+    legacyBeatText,
     screenshotPath,
   };
 } catch (error) {

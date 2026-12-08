@@ -180,11 +180,46 @@
           </section>
         </aside>
       </div>
+
+      <section class="panel legacy-panel" aria-label="旧出厂证迁读">
+        <div class="panel-head">
+          <h2>旧出厂证迁读 · 各按签发时档位读取</h2>
+          <div class="legacy-actions">
+            <button id="legacyImportBtn" class="btn accent" type="button">导入旧出厂证（整箱 100 张）</button>
+            <span id="legacyStatus" class="pill status-idle">未导入</span>
+          </div>
+        </div>
+        <div class="legacy-summary-bar">
+          <span id="legacyReopen">整箱复开 —（四核预算 &lt; 3 s）</span>
+          <span id="legacyVerify">逐张核对 —（误差不超末位一格）</span>
+        </div>
+        <div class="legacy-grid">
+          <div class="legacy-col">
+            <h3>已签清单 <span id="legacySignedCount" class="muted">0</span></h3>
+            <div id="legacySignedList" class="legacy-list" aria-live="polite">
+              <span class="muted">导入后按签发档位列出。</span>
+            </div>
+          </div>
+          <div class="legacy-col pending">
+            <h3>待核清单 · 档位不明 <span id="legacyPendingCount" class="muted">0</span></h3>
+            <div id="legacyPendingList" class="legacy-list" aria-live="polite">
+              <span class="muted">待核证单列，不进入已签清单。</span>
+            </div>
+          </div>
+          <div class="legacy-col legacy-detail-col">
+            <h3>签发原档 · 实测值 · 检定节拍</h3>
+            <div id="legacyDetail" class="legacy-detail">
+              <span class="muted">导入后在左侧选择证书，查看签发时原档与实测值，并可回听检定节拍。</span>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="footer">
       <span>协议：GR v1 · CRC32 · 校准分片重组</span>
       <span>精度向量：25 组 × 4 档 × 9 级阶梯 · 换档前后误差 ≤ 0.01 单位</span>
+      <span>旧证迁读：100 张 × 166 B 原档 · 分页送达 · 逐张核对 ≤ 末位一格</span>
     </footer>
   </div>
 

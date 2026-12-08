@@ -1,0 +1,6723 @@
+{
+  "schema": "gain-replay/legacy-certs/v1",
+  "count": 100,
+  "pointCount": 9,
+  "recordBytes": 166,
+  "pageSize": 12,
+  "grids": {
+    "gain": 1e-12,
+    "offset": 0.000001,
+    "standard": 0.0001
+  },
+  "pendingCertNumbers": [
+    6,
+    20,
+    34,
+    48,
+    62,
+    77,
+    91
+  ],
+  "certs": [
+    {
+      "certNumber": 1,
+      "certId": "LC-0001",
+      "machineNumber": 1,
+      "machineCode": "M-001",
+      "gear": 0,
+      "issuedAtMs": 1423267200000,
+      "issuedAt": "2015-02-07T00:00:00.000Z",
+      "gain": "0.000004986085",
+      "offset": "0.028377",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0284",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2749",
+          "cadenceMs": 115
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5214",
+          "cadenceMs": 220
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7679",
+          "cadenceMs": 326
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0145",
+          "cadenceMs": 428
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2610",
+          "cadenceMs": 524
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5075",
+          "cadenceMs": 627
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7540",
+          "cadenceMs": 737
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0005",
+          "cadenceMs": 844
+        }
+      ]
+    },
+    {
+      "certNumber": 2,
+      "certId": "LC-0002",
+      "machineNumber": 2,
+      "machineCode": "M-002",
+      "gear": 1,
+      "issuedAtMs": 1426474800000,
+      "issuedAt": "2015-03-16T03:00:00.000Z",
+      "gain": "0.000050050195",
+      "offset": "0.026765",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0268",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5393",
+          "cadenceMs": 118
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0519",
+          "cadenceMs": 241
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5644",
+          "cadenceMs": 356
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0770",
+          "cadenceMs": 463
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5895",
+          "cadenceMs": 584
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1021",
+          "cadenceMs": 701
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6146",
+          "cadenceMs": 815
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1272",
+          "cadenceMs": 917
+        }
+      ]
+    },
+    {
+      "certNumber": 3,
+      "certId": "LC-0003",
+      "machineNumber": 3,
+      "machineCode": "M-003",
+      "gear": 3,
+      "issuedAtMs": 1429682400000,
+      "issuedAt": "2015-04-22T06:00:00.000Z",
+      "gain": "0.005006550557",
+      "offset": "0.010451",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0105",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1251.6481",
+          "cadenceMs": 121
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2503.2857",
+          "cadenceMs": 230
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3754.9234",
+          "cadenceMs": 331
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5006.5610",
+          "cadenceMs": 434
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6258.1986",
+          "cadenceMs": 554
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7509.8363",
+          "cadenceMs": 657
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8761.4739",
+          "cadenceMs": 763
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10013.1116",
+          "cadenceMs": 877
+        }
+      ]
+    },
+    {
+      "certNumber": 4,
+      "certId": "LC-0004",
+      "machineNumber": 4,
+      "machineCode": "M-004",
+      "gear": 1,
+      "issuedAtMs": 1432861200000,
+      "issuedAt": "2015-05-29T01:00:00.000Z",
+      "gain": "0.000050081431",
+      "offset": "-0.034491",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0345",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4859",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0062",
+          "cadenceMs": 250
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5266",
+          "cadenceMs": 362
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0469",
+          "cadenceMs": 489
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5673",
+          "cadenceMs": 597
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.0877",
+          "cadenceMs": 727
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6080",
+          "cadenceMs": 841
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1284",
+          "cadenceMs": 959
+        }
+      ]
+    },
+    {
+      "certNumber": 5,
+      "certId": "LC-0005",
+      "machineNumber": 5,
+      "machineCode": "M-005",
+      "gear": 1,
+      "issuedAtMs": 1436065200000,
+      "issuedAt": "2015-07-05T03:00:00.000Z",
+      "gain": "0.000049928637",
+      "offset": "-0.021484",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0215",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4607",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9428",
+          "cadenceMs": 228
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4250",
+          "cadenceMs": 346
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9072",
+          "cadenceMs": 467
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.3893",
+          "cadenceMs": 573
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.8715",
+          "cadenceMs": 685
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3536",
+          "cadenceMs": 810
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8358",
+          "cadenceMs": 924
+        }
+      ]
+    },
+    {
+      "certNumber": 6,
+      "certId": "LC-0006",
+      "machineNumber": 6,
+      "machineCode": "M-006",
+      "gear": null,
+      "issuedAtMs": 1439251200000,
+      "issuedAt": "2015-08-11T00:00:00.000Z",
+      "gain": "0.000499593098",
+      "offset": "0.015748",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0157",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.9140",
+          "cadenceMs": 124
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.8123",
+          "cadenceMs": 246
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.7106",
+          "cadenceMs": 365
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.6088",
+          "cadenceMs": 487
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.5071",
+          "cadenceMs": 595
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "749.4054",
+          "cadenceMs": 722
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "874.3037",
+          "cadenceMs": 839
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "999.2019",
+          "cadenceMs": 956
+        }
+      ]
+    },
+    {
+      "certNumber": 7,
+      "certId": "LC-0007",
+      "machineNumber": 7,
+      "machineCode": "M-007",
+      "gear": 1,
+      "issuedAtMs": 1442473200000,
+      "issuedAt": "2015-09-17T07:00:00.000Z",
+      "gain": "0.000050009269",
+      "offset": "-0.040200",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0402",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4621",
+          "cadenceMs": 123
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9644",
+          "cadenceMs": 231
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4668",
+          "cadenceMs": 338
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9691",
+          "cadenceMs": 462
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4714",
+          "cadenceMs": 563
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9737",
+          "cadenceMs": 684
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4760",
+          "cadenceMs": 790
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9783",
+          "cadenceMs": 903
+        }
+      ]
+    },
+    {
+      "certNumber": 8,
+      "certId": "LC-0008",
+      "machineNumber": 8,
+      "machineCode": "M-008",
+      "gear": 0,
+      "issuedAtMs": 1445648400000,
+      "issuedAt": "2015-10-24T01:00:00.000Z",
+      "gain": "0.000005010967",
+      "offset": "-0.003873",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0039",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2489",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5016",
+          "cadenceMs": 239
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7544",
+          "cadenceMs": 347
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0071",
+          "cadenceMs": 465
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2598",
+          "cadenceMs": 589
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5126",
+          "cadenceMs": 698
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7653",
+          "cadenceMs": 810
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0181",
+          "cadenceMs": 938
+        }
+      ]
+    },
+    {
+      "certNumber": 9,
+      "certId": "LC-0009",
+      "machineNumber": 9,
+      "machineCode": "M-009",
+      "gear": 2,
+      "issuedAtMs": 1448845200000,
+      "issuedAt": "2015-11-30T01:00:00.000Z",
+      "gain": "0.000500157532",
+      "offset": "0.014075",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0141",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.0535",
+          "cadenceMs": 123
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.0928",
+          "cadenceMs": 250
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.1322",
+          "cadenceMs": 364
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.1716",
+          "cadenceMs": 485
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "625.2110",
+          "cadenceMs": 601
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "750.2504",
+          "cadenceMs": 733
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "875.2898",
+          "cadenceMs": 847
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1000.3291",
+          "cadenceMs": 971
+        }
+      ]
+    },
+    {
+      "certNumber": 10,
+      "certId": "LC-0010",
+      "machineNumber": 10,
+      "machineCode": "M-010",
+      "gear": 3,
+      "issuedAtMs": 1452063600000,
+      "issuedAt": "2016-01-06T07:00:00.000Z",
+      "gain": "0.004996141942",
+      "offset": "0.017464",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0175",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.0529",
+          "cadenceMs": 107
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2498.0884",
+          "cadenceMs": 212
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3747.1239",
+          "cadenceMs": 313
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4996.1594",
+          "cadenceMs": 420
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6245.1949",
+          "cadenceMs": 523
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7494.2304",
+          "cadenceMs": 635
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8743.2659",
+          "cadenceMs": 732
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9992.3013",
+          "cadenceMs": 837
+        }
+      ]
+    },
+    {
+      "certNumber": 11,
+      "certId": "LC-0011",
+      "machineNumber": 11,
+      "machineCode": "M-011",
+      "gear": 1,
+      "issuedAtMs": 1455260400000,
+      "issuedAt": "2016-02-12T07:00:00.000Z",
+      "gain": "0.000050088807",
+      "offset": "0.001350",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0014",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5236",
+          "cadenceMs": 134
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0458",
+          "cadenceMs": 253
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5680",
+          "cadenceMs": 365
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0902",
+          "cadenceMs": 485
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.6124",
+          "cadenceMs": 616
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1346",
+          "cadenceMs": 728
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6568",
+          "cadenceMs": 858
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1790",
+          "cadenceMs": 977
+        }
+      ]
+    },
+    {
+      "certNumber": 12,
+      "certId": "LC-0012",
+      "machineNumber": 12,
+      "machineCode": "M-012",
+      "gear": 2,
+      "issuedAtMs": 1458453600000,
+      "issuedAt": "2016-03-20T06:00:00.000Z",
+      "gain": "0.000499292049",
+      "offset": "-0.021685",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0217",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.8013",
+          "cadenceMs": 110
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.6243",
+          "cadenceMs": 216
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.4474",
+          "cadenceMs": 316
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.2704",
+          "cadenceMs": 432
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.0934",
+          "cadenceMs": 528
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "748.9164",
+          "cadenceMs": 643
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "873.7394",
+          "cadenceMs": 741
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "998.5624",
+          "cadenceMs": 842
+        }
+      ]
+    },
+    {
+      "certNumber": 13,
+      "certId": "LC-0013",
+      "machineNumber": 13,
+      "machineCode": "M-013",
+      "gear": 2,
+      "issuedAtMs": 1461654000000,
+      "issuedAt": "2016-04-26T07:00:00.000Z",
+      "gain": "0.000499576108",
+      "offset": "-0.014416",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0144",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.8796",
+          "cadenceMs": 101
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.7736",
+          "cadenceMs": 212
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.6677",
+          "cadenceMs": 306
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.5617",
+          "cadenceMs": 411
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.4557",
+          "cadenceMs": 505
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "749.3497",
+          "cadenceMs": 611
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "874.2438",
+          "cadenceMs": 702
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "999.1378",
+          "cadenceMs": 814
+        }
+      ]
+    },
+    {
+      "certNumber": 14,
+      "certId": "LC-0014",
+      "machineNumber": 14,
+      "machineCode": "M-014",
+      "gear": 3,
+      "issuedAtMs": 1464832800000,
+      "issuedAt": "2016-06-02T02:00:00.000Z",
+      "gain": "0.004999806164",
+      "offset": "-0.020641",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0206",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.9309",
+          "cadenceMs": 117
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2499.8824",
+          "cadenceMs": 230
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3749.8340",
+          "cadenceMs": 341
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4999.7855",
+          "cadenceMs": 449
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6249.7371",
+          "cadenceMs": 559
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7499.6886",
+          "cadenceMs": 670
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8749.6401",
+          "cadenceMs": 773
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9999.5917",
+          "cadenceMs": 893
+        }
+      ]
+    },
+    {
+      "certNumber": 15,
+      "certId": "LC-0015",
+      "machineNumber": 15,
+      "machineCode": "M-015",
+      "gear": 2,
+      "issuedAtMs": 1468029600000,
+      "issuedAt": "2016-07-09T02:00:00.000Z",
+      "gain": "0.000499293042",
+      "offset": "-0.036319",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0363",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.7869",
+          "cadenceMs": 123
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.6102",
+          "cadenceMs": 239
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.4335",
+          "cadenceMs": 356
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.2567",
+          "cadenceMs": 461
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.0800",
+          "cadenceMs": 579
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "748.9032",
+          "cadenceMs": 693
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "873.7265",
+          "cadenceMs": 812
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "998.5498",
+          "cadenceMs": 930
+        }
+      ]
+    },
+    {
+      "certNumber": 16,
+      "certId": "LC-0016",
+      "machineNumber": 16,
+      "machineCode": "M-016",
+      "gear": 0,
+      "issuedAtMs": 1471230000000,
+      "issuedAt": "2016-08-15T03:00:00.000Z",
+      "gain": "0.000005020031",
+      "offset": "-0.047601",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0476",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2074",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4624",
+          "cadenceMs": 225
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7174",
+          "cadenceMs": 327
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9724",
+          "cadenceMs": 432
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2274",
+          "cadenceMs": 539
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4824",
+          "cadenceMs": 647
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7375",
+          "cadenceMs": 755
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9925",
+          "cadenceMs": 867
+        }
+      ]
+    },
+    {
+      "certNumber": 17,
+      "certId": "LC-0017",
+      "machineNumber": 17,
+      "machineCode": "M-017",
+      "gear": 0,
+      "issuedAtMs": 1474437600000,
+      "issuedAt": "2016-09-21T06:00:00.000Z",
+      "gain": "0.000005012110",
+      "offset": "-0.019752",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0198",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2333",
+          "cadenceMs": 125
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4863",
+          "cadenceMs": 249
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7393",
+          "cadenceMs": 374
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9924",
+          "cadenceMs": 500
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2454",
+          "cadenceMs": 623
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4984",
+          "cadenceMs": 749
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7514",
+          "cadenceMs": 863
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0045",
+          "cadenceMs": 994
+        }
+      ]
+    },
+    {
+      "certNumber": 18,
+      "certId": "LC-0018",
+      "machineNumber": 18,
+      "machineCode": "M-018",
+      "gear": 0,
+      "issuedAtMs": 1477638000000,
+      "issuedAt": "2016-10-28T07:00:00.000Z",
+      "gain": "0.000005024960",
+      "offset": "-0.031643",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0316",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2246",
+          "cadenceMs": 125
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4808",
+          "cadenceMs": 235
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7371",
+          "cadenceMs": 349
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9933",
+          "cadenceMs": 459
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2496",
+          "cadenceMs": 566
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5058",
+          "cadenceMs": 683
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7620",
+          "cadenceMs": 794
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0183",
+          "cadenceMs": 899
+        }
+      ]
+    },
+    {
+      "certNumber": 19,
+      "certId": "LC-0019",
+      "machineNumber": 19,
+      "machineCode": "M-019",
+      "gear": 3,
+      "issuedAtMs": 1480824000000,
+      "issuedAt": "2016-12-04T04:00:00.000Z",
+      "gain": "0.004993856117",
+      "offset": "0.030358",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0304",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.4944",
+          "cadenceMs": 131
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2496.9584",
+          "cadenceMs": 249
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3745.4224",
+          "cadenceMs": 361
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4993.8865",
+          "cadenceMs": 485
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6242.3505",
+          "cadenceMs": 596
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7490.8145",
+          "cadenceMs": 725
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8739.2786",
+          "cadenceMs": 837
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9987.7426",
+          "cadenceMs": 955
+        }
+      ]
+    },
+    {
+      "certNumber": 20,
+      "certId": "LC-0020",
+      "machineNumber": 20,
+      "machineCode": "M-020",
+      "gear": null,
+      "issuedAtMs": 1484031600000,
+      "issuedAt": "2017-01-10T07:00:00.000Z",
+      "gain": "0.000499126635",
+      "offset": "0.006622",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0066",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.7883",
+          "cadenceMs": 124
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.5699",
+          "cadenceMs": 255
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.3516",
+          "cadenceMs": 379
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.1333",
+          "cadenceMs": 497
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "623.9149",
+          "cadenceMs": 626
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "748.6966",
+          "cadenceMs": 737
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "873.4782",
+          "cadenceMs": 861
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "998.2599",
+          "cadenceMs": 986
+        }
+      ]
+    },
+    {
+      "certNumber": 21,
+      "certId": "LC-0021",
+      "machineNumber": 21,
+      "machineCode": "M-021",
+      "gear": 3,
+      "issuedAtMs": 1487203200000,
+      "issuedAt": "2017-02-16T00:00:00.000Z",
+      "gain": "0.004993974044",
+      "offset": "-0.031162",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0312",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.4623",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2496.9559",
+          "cadenceMs": 241
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3745.4494",
+          "cadenceMs": 365
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4993.9429",
+          "cadenceMs": 489
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6242.4364",
+          "cadenceMs": 599
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7490.9299",
+          "cadenceMs": 729
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8739.4234",
+          "cadenceMs": 838
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9987.9169",
+          "cadenceMs": 968
+        }
+      ]
+    },
+    {
+      "certNumber": 22,
+      "certId": "LC-0022",
+      "machineNumber": 22,
+      "machineCode": "M-022",
+      "gear": 2,
+      "issuedAtMs": 1490403600000,
+      "issuedAt": "2017-03-25T01:00:00.000Z",
+      "gain": "0.000500461494",
+      "offset": "-0.011313",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0113",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.1041",
+          "cadenceMs": 117
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.2194",
+          "cadenceMs": 226
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.3348",
+          "cadenceMs": 330
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.4502",
+          "cadenceMs": 444
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "625.5656",
+          "cadenceMs": 547
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "750.6809",
+          "cadenceMs": 648
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "875.7963",
+          "cadenceMs": 760
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1000.9117",
+          "cadenceMs": 872
+        }
+      ]
+    },
+    {
+      "certNumber": 23,
+      "certId": "LC-0023",
+      "machineNumber": 23,
+      "machineCode": "M-023",
+      "gear": 3,
+      "issuedAtMs": 1493604000000,
+      "issuedAt": "2017-05-01T02:00:00.000Z",
+      "gain": "0.004997772395",
+      "offset": "0.028495",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0285",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.4716",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2498.9147",
+          "cadenceMs": 239
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3748.3578",
+          "cadenceMs": 362
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4997.8009",
+          "cadenceMs": 481
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6247.2440",
+          "cadenceMs": 595
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7496.6871",
+          "cadenceMs": 711
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8746.1302",
+          "cadenceMs": 830
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9995.5733",
+          "cadenceMs": 946
+        }
+      ]
+    },
+    {
+      "certNumber": 24,
+      "certId": "LC-0024",
+      "machineNumber": 24,
+      "machineCode": "M-024",
+      "gear": 1,
+      "issuedAtMs": 1496818800000,
+      "issuedAt": "2017-06-07T07:00:00.000Z",
+      "gain": "0.000049956312",
+      "offset": "-0.001271",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0013",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4878",
+          "cadenceMs": 124
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9769",
+          "cadenceMs": 228
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4660",
+          "cadenceMs": 340
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9550",
+          "cadenceMs": 444
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4441",
+          "cadenceMs": 556
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9332",
+          "cadenceMs": 679
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4223",
+          "cadenceMs": 787
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9114",
+          "cadenceMs": 890
+        }
+      ]
+    },
+    {
+      "certNumber": 25,
+      "certId": "LC-0025",
+      "machineNumber": 25,
+      "machineCode": "M-025",
+      "gear": 3,
+      "issuedAtMs": 1499990400000,
+      "issuedAt": "2017-07-14T00:00:00.000Z",
+      "gain": "0.005008930354",
+      "offset": "0.009839",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0098",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1252.2424",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2504.4750",
+          "cadenceMs": 224
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3756.7076",
+          "cadenceMs": 322
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5008.9402",
+          "cadenceMs": 432
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6261.1728",
+          "cadenceMs": 536
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7513.4054",
+          "cadenceMs": 646
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8765.6380",
+          "cadenceMs": 750
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10017.8705",
+          "cadenceMs": 850
+        }
+      ]
+    },
+    {
+      "certNumber": 26,
+      "certId": "LC-0026",
+      "machineNumber": 26,
+      "machineCode": "M-026",
+      "gear": 0,
+      "issuedAtMs": 1503201600000,
+      "issuedAt": "2017-08-20T04:00:00.000Z",
+      "gain": "0.000005012673",
+      "offset": "-0.020275",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0203",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2329",
+          "cadenceMs": 108
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4861",
+          "cadenceMs": 221
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7392",
+          "cadenceMs": 329
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9924",
+          "cadenceMs": 438
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2456",
+          "cadenceMs": 548
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4987",
+          "cadenceMs": 651
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7519",
+          "cadenceMs": 755
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0051",
+          "cadenceMs": 862
+        }
+      ]
+    },
+    {
+      "certNumber": 27,
+      "certId": "LC-0027",
+      "machineNumber": 27,
+      "machineCode": "M-027",
+      "gear": 3,
+      "issuedAtMs": 1506391200000,
+      "issuedAt": "2017-09-26T02:00:00.000Z",
+      "gain": "0.004990563402",
+      "offset": "0.041216",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0412",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1247.6821",
+          "cadenceMs": 115
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2495.3229",
+          "cadenceMs": 224
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3742.9638",
+          "cadenceMs": 340
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4990.6046",
+          "cadenceMs": 454
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6238.2455",
+          "cadenceMs": 555
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7485.8863",
+          "cadenceMs": 675
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8733.5272",
+          "cadenceMs": 785
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9981.1680",
+          "cadenceMs": 883
+        }
+      ]
+    },
+    {
+      "certNumber": 28,
+      "certId": "LC-0028",
+      "machineNumber": 28,
+      "machineCode": "M-028",
+      "gear": 1,
+      "issuedAtMs": 1509588000000,
+      "issuedAt": "2017-11-02T02:00:00.000Z",
+      "gain": "0.000049988527",
+      "offset": "0.009207",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0092",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5063",
+          "cadenceMs": 104
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0035",
+          "cadenceMs": 208
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5006",
+          "cadenceMs": 311
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9977",
+          "cadenceMs": 419
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4949",
+          "cadenceMs": 517
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9920",
+          "cadenceMs": 620
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4891",
+          "cadenceMs": 735
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9863",
+          "cadenceMs": 838
+        }
+      ]
+    },
+    {
+      "certNumber": 29,
+      "certId": "LC-0029",
+      "machineNumber": 29,
+      "machineCode": "M-029",
+      "gear": 3,
+      "issuedAtMs": 1512792000000,
+      "issuedAt": "2017-12-09T04:00:00.000Z",
+      "gain": "0.005007040112",
+      "offset": "-0.015535",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0155",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1251.7445",
+          "cadenceMs": 106
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2503.5045",
+          "cadenceMs": 205
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3755.2645",
+          "cadenceMs": 314
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5007.0246",
+          "cadenceMs": 404
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6258.7846",
+          "cadenceMs": 506
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7510.5446",
+          "cadenceMs": 617
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8762.3047",
+          "cadenceMs": 713
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10014.0647",
+          "cadenceMs": 815
+        }
+      ]
+    },
+    {
+      "certNumber": 30,
+      "certId": "LC-0030",
+      "machineNumber": 30,
+      "machineCode": "M-030",
+      "gear": 0,
+      "issuedAtMs": 1515992400000,
+      "issuedAt": "2018-01-15T05:00:00.000Z",
+      "gain": "0.000005010635",
+      "offset": "-0.013061",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0131",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2396",
+          "cadenceMs": 105
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4923",
+          "cadenceMs": 205
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7449",
+          "cadenceMs": 309
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9976",
+          "cadenceMs": 415
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2502",
+          "cadenceMs": 518
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5029",
+          "cadenceMs": 621
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7555",
+          "cadenceMs": 724
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0082",
+          "cadenceMs": 824
+        }
+      ]
+    },
+    {
+      "certNumber": 31,
+      "certId": "LC-0031",
+      "machineNumber": 31,
+      "machineCode": "M-031",
+      "gear": 3,
+      "issuedAtMs": 1519196400000,
+      "issuedAt": "2018-02-21T07:00:00.000Z",
+      "gain": "0.004993631939",
+      "offset": "-0.011845",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0118",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.3961",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2496.8041",
+          "cadenceMs": 226
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3745.2121",
+          "cadenceMs": 330
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4993.6201",
+          "cadenceMs": 449
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6242.0281",
+          "cadenceMs": 551
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7490.4361",
+          "cadenceMs": 662
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8738.8440",
+          "cadenceMs": 769
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9987.2520",
+          "cadenceMs": 873
+        }
+      ]
+    },
+    {
+      "certNumber": 32,
+      "certId": "LC-0032",
+      "machineNumber": 32,
+      "machineCode": "M-032",
+      "gear": 3,
+      "issuedAtMs": 1522378800000,
+      "issuedAt": "2018-03-30T03:00:00.000Z",
+      "gain": "0.005000773829",
+      "offset": "-0.018130",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0181",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1250.1753",
+          "cadenceMs": 116
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2500.3688",
+          "cadenceMs": 227
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3750.5622",
+          "cadenceMs": 332
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5000.7557",
+          "cadenceMs": 442
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6250.9492",
+          "cadenceMs": 548
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7501.1426",
+          "cadenceMs": 648
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8751.3361",
+          "cadenceMs": 764
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10001.5295",
+          "cadenceMs": 863
+        }
+      ]
+    },
+    {
+      "certNumber": 33,
+      "certId": "LC-0033",
+      "machineNumber": 33,
+      "machineCode": "M-033",
+      "gear": 1,
+      "issuedAtMs": 1525564800000,
+      "issuedAt": "2018-05-06T00:00:00.000Z",
+      "gain": "0.000049965356",
+      "offset": "-0.004510",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0045",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4868",
+          "cadenceMs": 109
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9782",
+          "cadenceMs": 207
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4695",
+          "cadenceMs": 310
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9608",
+          "cadenceMs": 406
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4522",
+          "cadenceMs": 518
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9435",
+          "cadenceMs": 608
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4349",
+          "cadenceMs": 715
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9262",
+          "cadenceMs": 810
+        }
+      ]
+    },
+    {
+      "certNumber": 34,
+      "certId": "LC-0034",
+      "machineNumber": 34,
+      "machineCode": "M-034",
+      "gear": null,
+      "issuedAtMs": 1528779600000,
+      "issuedAt": "2018-06-12T05:00:00.000Z",
+      "gain": "0.000005017393",
+      "offset": "-0.042890",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0429",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2115",
+          "cadenceMs": 116
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4658",
+          "cadenceMs": 225
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7202",
+          "cadenceMs": 332
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9745",
+          "cadenceMs": 436
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2289",
+          "cadenceMs": 555
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4832",
+          "cadenceMs": 650
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7375",
+          "cadenceMs": 766
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9919",
+          "cadenceMs": 867
+        }
+      ]
+    },
+    {
+      "certNumber": 35,
+      "certId": "LC-0035",
+      "machineNumber": 35,
+      "machineCode": "M-035",
+      "gear": 0,
+      "issuedAtMs": 1531969200000,
+      "issuedAt": "2018-07-19T03:00:00.000Z",
+      "gain": "0.000004981749",
+      "offset": "0.037854",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0379",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2833",
+          "cadenceMs": 132
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5287",
+          "cadenceMs": 247
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7742",
+          "cadenceMs": 363
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0196",
+          "cadenceMs": 476
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2650",
+          "cadenceMs": 590
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5105",
+          "cadenceMs": 720
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7559",
+          "cadenceMs": 826
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0014",
+          "cadenceMs": 955
+        }
+      ]
+    },
+    {
+      "certNumber": 36,
+      "certId": "LC-0036",
+      "machineNumber": 36,
+      "machineCode": "M-036",
+      "gear": 3,
+      "issuedAtMs": 1535169600000,
+      "issuedAt": "2018-08-25T04:00:00.000Z",
+      "gain": "0.005002755906",
+      "offset": "0.048544",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0485",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1250.7375",
+          "cadenceMs": 118
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2501.4265",
+          "cadenceMs": 226
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3752.1155",
+          "cadenceMs": 322
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5002.8045",
+          "cadenceMs": 440
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6253.4934",
+          "cadenceMs": 549
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7504.1824",
+          "cadenceMs": 643
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8754.8714",
+          "cadenceMs": 756
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10005.5604",
+          "cadenceMs": 857
+        }
+      ]
+    },
+    {
+      "certNumber": 37,
+      "certId": "LC-0037",
+      "machineNumber": 37,
+      "machineCode": "M-037",
+      "gear": 2,
+      "issuedAtMs": 1538366400000,
+      "issuedAt": "2018-10-01T04:00:00.000Z",
+      "gain": "0.000499361589",
+      "offset": "0.001891",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0019",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.8423",
+          "cadenceMs": 107
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.6827",
+          "cadenceMs": 216
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.5231",
+          "cadenceMs": 330
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.3635",
+          "cadenceMs": 432
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.2039",
+          "cadenceMs": 539
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "749.0443",
+          "cadenceMs": 647
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "873.8847",
+          "cadenceMs": 745
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "998.7251",
+          "cadenceMs": 850
+        }
+      ]
+    },
+    {
+      "certNumber": 38,
+      "certId": "LC-0038",
+      "machineNumber": 38,
+      "machineCode": "M-038",
+      "gear": 1,
+      "issuedAtMs": 1541570400000,
+      "issuedAt": "2018-11-07T06:00:00.000Z",
+      "gain": "0.000049950316",
+      "offset": "0.040223",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0402",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5278",
+          "cadenceMs": 121
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0154",
+          "cadenceMs": 248
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5030",
+          "cadenceMs": 357
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9905",
+          "cadenceMs": 482
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4781",
+          "cadenceMs": 599
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9657",
+          "cadenceMs": 712
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4533",
+          "cadenceMs": 829
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9409",
+          "cadenceMs": 956
+        }
+      ]
+    },
+    {
+      "certNumber": 39,
+      "certId": "LC-0039",
+      "machineNumber": 39,
+      "machineCode": "M-039",
+      "gear": 3,
+      "issuedAtMs": 1544770800000,
+      "issuedAt": "2018-12-14T07:00:00.000Z",
+      "gain": "0.005004478292",
+      "offset": "-0.034599",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0346",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1251.0850",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2502.2045",
+          "cadenceMs": 233
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3753.3241",
+          "cadenceMs": 346
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5004.4437",
+          "cadenceMs": 458
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6255.5633",
+          "cadenceMs": 569
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7506.6828",
+          "cadenceMs": 674
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8757.8024",
+          "cadenceMs": 792
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10008.9220",
+          "cadenceMs": 907
+        }
+      ]
+    },
+    {
+      "certNumber": 40,
+      "certId": "LC-0040",
+      "machineNumber": 40,
+      "machineCode": "M-040",
+      "gear": 0,
+      "issuedAtMs": 1547953200000,
+      "issuedAt": "2019-01-20T03:00:00.000Z",
+      "gain": "0.000005011975",
+      "offset": "-0.028814",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0288",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2242",
+          "cadenceMs": 126
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4772",
+          "cadenceMs": 241
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7302",
+          "cadenceMs": 352
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9832",
+          "cadenceMs": 479
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2362",
+          "cadenceMs": 583
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4891",
+          "cadenceMs": 709
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7421",
+          "cadenceMs": 818
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9951",
+          "cadenceMs": 936
+        }
+      ]
+    },
+    {
+      "certNumber": 41,
+      "certId": "LC-0041",
+      "machineNumber": 41,
+      "machineCode": "M-041",
+      "gear": 1,
+      "issuedAtMs": 1551139200000,
+      "issuedAt": "2019-02-26T00:00:00.000Z",
+      "gain": "0.000049945288",
+      "offset": "-0.036428",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0364",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4499",
+          "cadenceMs": 121
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9362",
+          "cadenceMs": 227
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4225",
+          "cadenceMs": 343
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9089",
+          "cadenceMs": 461
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.3952",
+          "cadenceMs": 569
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.8815",
+          "cadenceMs": 680
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3678",
+          "cadenceMs": 791
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8541",
+          "cadenceMs": 908
+        }
+      ]
+    },
+    {
+      "certNumber": 42,
+      "certId": "LC-0042",
+      "machineNumber": 42,
+      "machineCode": "M-042",
+      "gear": 3,
+      "issuedAtMs": 1554346800000,
+      "issuedAt": "2019-04-04T03:00:00.000Z",
+      "gain": "0.004993962472",
+      "offset": "0.003833",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0038",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.4945",
+          "cadenceMs": 123
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2496.9851",
+          "cadenceMs": 228
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3745.4757",
+          "cadenceMs": 341
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4993.9663",
+          "cadenceMs": 456
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6242.4569",
+          "cadenceMs": 574
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7490.9475",
+          "cadenceMs": 691
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8739.4382",
+          "cadenceMs": 803
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9987.9288",
+          "cadenceMs": 914
+        }
+      ]
+    },
+    {
+      "certNumber": 43,
+      "certId": "LC-0043",
+      "machineNumber": 43,
+      "machineCode": "M-043",
+      "gear": 1,
+      "issuedAtMs": 1557540000000,
+      "issuedAt": "2019-05-11T02:00:00.000Z",
+      "gain": "0.000050003488",
+      "offset": "0.046428",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0464",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5473",
+          "cadenceMs": 108
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0482",
+          "cadenceMs": 219
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5490",
+          "cadenceMs": 321
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0499",
+          "cadenceMs": 428
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5508",
+          "cadenceMs": 529
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.0517",
+          "cadenceMs": 635
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.5525",
+          "cadenceMs": 742
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.0534",
+          "cadenceMs": 848
+        }
+      ]
+    },
+    {
+      "certNumber": 44,
+      "certId": "LC-0044",
+      "machineNumber": 44,
+      "machineCode": "M-044",
+      "gear": 3,
+      "issuedAtMs": 1560736800000,
+      "issuedAt": "2019-06-17T02:00:00.000Z",
+      "gain": "0.004990819536",
+      "offset": "0.005858",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0059",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1247.7107",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2495.4156",
+          "cadenceMs": 223
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3743.1205",
+          "cadenceMs": 332
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4990.8254",
+          "cadenceMs": 434
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6238.5303",
+          "cadenceMs": 543
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7486.2352",
+          "cadenceMs": 655
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8733.9400",
+          "cadenceMs": 754
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9981.6449",
+          "cadenceMs": 869
+        }
+      ]
+    },
+    {
+      "certNumber": 45,
+      "certId": "LC-0045",
+      "machineNumber": 45,
+      "machineCode": "M-045",
+      "gear": 0,
+      "issuedAtMs": 1563930000000,
+      "issuedAt": "2019-07-24T01:00:00.000Z",
+      "gain": "0.000004974257",
+      "offset": "0.033543",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0335",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2771",
+          "cadenceMs": 112
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5207",
+          "cadenceMs": 212
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7642",
+          "cadenceMs": 327
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0078",
+          "cadenceMs": 427
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2514",
+          "cadenceMs": 530
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4949",
+          "cadenceMs": 637
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7385",
+          "cadenceMs": 743
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9821",
+          "cadenceMs": 849
+        }
+      ]
+    },
+    {
+      "certNumber": 46,
+      "certId": "LC-0046",
+      "machineNumber": 46,
+      "machineCode": "M-046",
+      "gear": 3,
+      "issuedAtMs": 1567123200000,
+      "issuedAt": "2019-08-30T00:00:00.000Z",
+      "gain": "0.004999874256",
+      "offset": "-0.014217",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0142",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.9543",
+          "cadenceMs": 107
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2499.9229",
+          "cadenceMs": 208
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3749.8915",
+          "cadenceMs": 303
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4999.8600",
+          "cadenceMs": 408
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6249.8286",
+          "cadenceMs": 511
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7499.7972",
+          "cadenceMs": 603
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8749.7657",
+          "cadenceMs": 715
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9999.7343",
+          "cadenceMs": 811
+        }
+      ]
+    },
+    {
+      "certNumber": 47,
+      "certId": "LC-0047",
+      "machineNumber": 47,
+      "machineCode": "M-047",
+      "gear": 1,
+      "issuedAtMs": 1570330800000,
+      "issuedAt": "2019-10-06T03:00:00.000Z",
+      "gain": "0.000049992989",
+      "offset": "-0.015510",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0155",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4827",
+          "cadenceMs": 112
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9810",
+          "cadenceMs": 210
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4792",
+          "cadenceMs": 310
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9775",
+          "cadenceMs": 424
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4757",
+          "cadenceMs": 519
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9740",
+          "cadenceMs": 627
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4722",
+          "cadenceMs": 721
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9705",
+          "cadenceMs": 837
+        }
+      ]
+    },
+    {
+      "certNumber": 48,
+      "certId": "LC-0048",
+      "machineNumber": 48,
+      "machineCode": "M-048",
+      "gear": null,
+      "issuedAtMs": 1573524000000,
+      "issuedAt": "2019-11-12T02:00:00.000Z",
+      "gain": "0.000004991755",
+      "offset": "0.016272",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0163",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2642",
+          "cadenceMs": 114
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5121",
+          "cadenceMs": 234
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7601",
+          "cadenceMs": 348
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0080",
+          "cadenceMs": 452
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2560",
+          "cadenceMs": 564
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5039",
+          "cadenceMs": 689
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7518",
+          "cadenceMs": 794
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9998",
+          "cadenceMs": 902
+        }
+      ]
+    },
+    {
+      "certNumber": 49,
+      "certId": "LC-0049",
+      "machineNumber": 49,
+      "machineCode": "M-049",
+      "gear": 1,
+      "issuedAtMs": 1576728000000,
+      "issuedAt": "2019-12-19T04:00:00.000Z",
+      "gain": "0.000049885262",
+      "offset": "0.046361",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0464",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5177",
+          "cadenceMs": 121
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9890",
+          "cadenceMs": 233
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4603",
+          "cadenceMs": 345
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9316",
+          "cadenceMs": 451
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4029",
+          "cadenceMs": 563
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.8743",
+          "cadenceMs": 675
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3456",
+          "cadenceMs": 788
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8169",
+          "cadenceMs": 895
+        }
+      ]
+    },
+    {
+      "certNumber": 50,
+      "certId": "LC-0050",
+      "machineNumber": 50,
+      "machineCode": "M-050",
+      "gear": 3,
+      "issuedAtMs": 1579921200000,
+      "issuedAt": "2020-01-25T03:00:00.000Z",
+      "gain": "0.004991505746",
+      "offset": "-0.021052",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0211",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1247.8554",
+          "cadenceMs": 106
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2495.7318",
+          "cadenceMs": 218
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3743.6083",
+          "cadenceMs": 322
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4991.4847",
+          "cadenceMs": 427
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6239.3611",
+          "cadenceMs": 545
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7487.2376",
+          "cadenceMs": 646
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8735.1140",
+          "cadenceMs": 745
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9982.9904",
+          "cadenceMs": 861
+        }
+      ]
+    },
+    {
+      "certNumber": 51,
+      "certId": "LC-0051",
+      "machineNumber": 51,
+      "machineCode": "M-051",
+      "gear": 3,
+      "issuedAtMs": 1583107200000,
+      "issuedAt": "2020-03-02T00:00:00.000Z",
+      "gain": "0.004996508295",
+      "offset": "-0.009137",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0091",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.1179",
+          "cadenceMs": 131
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2498.2450",
+          "cadenceMs": 244
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3747.3721",
+          "cadenceMs": 357
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4996.4992",
+          "cadenceMs": 484
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6245.6262",
+          "cadenceMs": 598
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7494.7533",
+          "cadenceMs": 712
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8743.8804",
+          "cadenceMs": 840
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9993.0075",
+          "cadenceMs": 954
+        }
+      ]
+    },
+    {
+      "certNumber": 52,
+      "certId": "LC-0052",
+      "machineNumber": 52,
+      "machineCode": "M-052",
+      "gear": 2,
+      "issuedAtMs": 1586314800000,
+      "issuedAt": "2020-04-08T03:00:00.000Z",
+      "gain": "0.000500309227",
+      "offset": "0.027724",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0277",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.1050",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.1823",
+          "cadenceMs": 239
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.2596",
+          "cadenceMs": 351
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.3370",
+          "cadenceMs": 469
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "625.4143",
+          "cadenceMs": 586
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "750.4916",
+          "cadenceMs": 704
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "875.5689",
+          "cadenceMs": 816
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1000.6462",
+          "cadenceMs": 933
+        }
+      ]
+    },
+    {
+      "certNumber": 53,
+      "certId": "LC-0053",
+      "machineNumber": 53,
+      "machineCode": "M-053",
+      "gear": 0,
+      "issuedAtMs": 1589508000000,
+      "issuedAt": "2020-05-15T02:00:00.000Z",
+      "gain": "0.000004989665",
+      "offset": "0.009073",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0091",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2565",
+          "cadenceMs": 108
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5039",
+          "cadenceMs": 216
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7513",
+          "cadenceMs": 325
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9987",
+          "cadenceMs": 438
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2462",
+          "cadenceMs": 541
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4936",
+          "cadenceMs": 648
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7410",
+          "cadenceMs": 758
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9884",
+          "cadenceMs": 865
+        }
+      ]
+    },
+    {
+      "certNumber": 54,
+      "certId": "LC-0054",
+      "machineNumber": 54,
+      "machineCode": "M-054",
+      "gear": 3,
+      "issuedAtMs": 1592704800000,
+      "issuedAt": "2020-06-21T02:00:00.000Z",
+      "gain": "0.005005563223",
+      "offset": "0.000165",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0002",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1251.3910",
+          "cadenceMs": 125
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2502.7818",
+          "cadenceMs": 233
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3754.1726",
+          "cadenceMs": 343
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5005.5634",
+          "cadenceMs": 456
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6256.9542",
+          "cadenceMs": 570
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7508.3450",
+          "cadenceMs": 693
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8759.7358",
+          "cadenceMs": 805
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10011.1266",
+          "cadenceMs": 912
+        }
+      ]
+    },
+    {
+      "certNumber": 55,
+      "certId": "LC-0055",
+      "machineNumber": 55,
+      "machineCode": "M-055",
+      "gear": 0,
+      "issuedAtMs": 1595901600000,
+      "issuedAt": "2020-07-28T02:00:00.000Z",
+      "gain": "0.000004994204",
+      "offset": "0.030069",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0301",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2786",
+          "cadenceMs": 114
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5272",
+          "cadenceMs": 219
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7757",
+          "cadenceMs": 321
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0243",
+          "cadenceMs": 430
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2728",
+          "cadenceMs": 540
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5214",
+          "cadenceMs": 646
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7699",
+          "cadenceMs": 750
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0185",
+          "cadenceMs": 852
+        }
+      ]
+    },
+    {
+      "certNumber": 56,
+      "certId": "LC-0056",
+      "machineNumber": 56,
+      "machineCode": "M-056",
+      "gear": 1,
+      "issuedAtMs": 1599094800000,
+      "issuedAt": "2020-09-03T01:00:00.000Z",
+      "gain": "0.000050101518",
+      "offset": "-0.008929",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0089",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5165",
+          "cadenceMs": 107
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0418",
+          "cadenceMs": 224
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5672",
+          "cadenceMs": 330
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0926",
+          "cadenceMs": 425
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.6180",
+          "cadenceMs": 538
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1433",
+          "cadenceMs": 647
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6687",
+          "cadenceMs": 754
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1941",
+          "cadenceMs": 847
+        }
+      ]
+    },
+    {
+      "certNumber": 57,
+      "certId": "LC-0057",
+      "machineNumber": 57,
+      "machineCode": "M-057",
+      "gear": 1,
+      "issuedAtMs": 1602298800000,
+      "issuedAt": "2020-10-10T03:00:00.000Z",
+      "gain": "0.000050060840",
+      "offset": "0.015240",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0152",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5305",
+          "cadenceMs": 127
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0457",
+          "cadenceMs": 242
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5609",
+          "cadenceMs": 361
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0761",
+          "cadenceMs": 491
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5913",
+          "cadenceMs": 611
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1065",
+          "cadenceMs": 729
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6217",
+          "cadenceMs": 849
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1369",
+          "cadenceMs": 966
+        }
+      ]
+    },
+    {
+      "certNumber": 58,
+      "certId": "LC-0058",
+      "machineNumber": 58,
+      "machineCode": "M-058",
+      "gear": 1,
+      "issuedAtMs": 1605510000000,
+      "issuedAt": "2020-11-16T07:00:00.000Z",
+      "gain": "0.000049956525",
+      "offset": "0.029553",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0296",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5187",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0078",
+          "cadenceMs": 237
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4969",
+          "cadenceMs": 357
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9861",
+          "cadenceMs": 466
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4752",
+          "cadenceMs": 585
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9643",
+          "cadenceMs": 711
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4535",
+          "cadenceMs": 826
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9426",
+          "cadenceMs": 942
+        }
+      ]
+    },
+    {
+      "certNumber": 59,
+      "certId": "LC-0059",
+      "machineNumber": 59,
+      "machineCode": "M-059",
+      "gear": 1,
+      "issuedAtMs": 1608688800000,
+      "issuedAt": "2020-12-23T02:00:00.000Z",
+      "gain": "0.000049980745",
+      "offset": "-0.001264",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0013",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4939",
+          "cadenceMs": 101
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9891",
+          "cadenceMs": 210
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4843",
+          "cadenceMs": 312
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9795",
+          "cadenceMs": 414
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4747",
+          "cadenceMs": 506
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9699",
+          "cadenceMs": 616
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4650",
+          "cadenceMs": 715
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9602",
+          "cadenceMs": 812
+        }
+      ]
+    },
+    {
+      "certNumber": 60,
+      "certId": "LC-0060",
+      "machineNumber": 60,
+      "machineCode": "M-060",
+      "gear": 0,
+      "issuedAtMs": 1611903600000,
+      "issuedAt": "2021-01-29T07:00:00.000Z",
+      "gain": "0.000005006183",
+      "offset": "0.002474",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0025",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2540",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5056",
+          "cadenceMs": 247
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7571",
+          "cadenceMs": 362
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0087",
+          "cadenceMs": 487
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2602",
+          "cadenceMs": 596
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5117",
+          "cadenceMs": 715
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7633",
+          "cadenceMs": 832
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0148",
+          "cadenceMs": 962
+        }
+      ]
+    },
+    {
+      "certNumber": 61,
+      "certId": "LC-0061",
+      "machineNumber": 61,
+      "machineCode": "M-061",
+      "gear": 0,
+      "issuedAtMs": 1615093200000,
+      "issuedAt": "2021-03-07T05:00:00.000Z",
+      "gain": "0.000004986472",
+      "offset": "0.024321",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0243",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2709",
+          "cadenceMs": 103
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5176",
+          "cadenceMs": 217
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7642",
+          "cadenceMs": 316
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0108",
+          "cadenceMs": 424
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2574",
+          "cadenceMs": 519
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5040",
+          "cadenceMs": 625
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7506",
+          "cadenceMs": 728
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9973",
+          "cadenceMs": 825
+        }
+      ]
+    },
+    {
+      "certNumber": 62,
+      "certId": "LC-0062",
+      "machineNumber": 62,
+      "machineCode": "M-062",
+      "gear": null,
+      "issuedAtMs": 1618272000000,
+      "issuedAt": "2021-04-13T00:00:00.000Z",
+      "gain": "0.004994345721",
+      "offset": "-0.015630",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0156",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.5708",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2497.1572",
+          "cadenceMs": 246
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3745.7437",
+          "cadenceMs": 358
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4994.3301",
+          "cadenceMs": 484
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6242.9165",
+          "cadenceMs": 591
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7491.5030",
+          "cadenceMs": 712
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8740.0894",
+          "cadenceMs": 827
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9988.6758",
+          "cadenceMs": 951
+        }
+      ]
+    },
+    {
+      "certNumber": 63,
+      "certId": "LC-0063",
+      "machineNumber": 63,
+      "machineCode": "M-063",
+      "gear": 0,
+      "issuedAtMs": 1621483200000,
+      "issuedAt": "2021-05-20T04:00:00.000Z",
+      "gain": "0.000005000609",
+      "offset": "-0.006468",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0065",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2437",
+          "cadenceMs": 108
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4938",
+          "cadenceMs": 209
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7440",
+          "cadenceMs": 314
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9941",
+          "cadenceMs": 419
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2443",
+          "cadenceMs": 511
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4944",
+          "cadenceMs": 612
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7446",
+          "cadenceMs": 710
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9947",
+          "cadenceMs": 811
+        }
+      ]
+    },
+    {
+      "certNumber": 64,
+      "certId": "LC-0064",
+      "machineNumber": 64,
+      "machineCode": "M-064",
+      "gear": 1,
+      "issuedAtMs": 1624676400000,
+      "issuedAt": "2021-06-26T03:00:00.000Z",
+      "gain": "0.000049902308",
+      "offset": "0.027790",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0278",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5034",
+          "cadenceMs": 109
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9789",
+          "cadenceMs": 211
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4545",
+          "cadenceMs": 304
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9301",
+          "cadenceMs": 412
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4057",
+          "cadenceMs": 503
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.8813",
+          "cadenceMs": 604
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3568",
+          "cadenceMs": 703
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8324",
+          "cadenceMs": 816
+        }
+      ]
+    },
+    {
+      "certNumber": 65,
+      "certId": "LC-0065",
+      "machineNumber": 65,
+      "machineCode": "M-065",
+      "gear": 0,
+      "issuedAtMs": 1627887600000,
+      "issuedAt": "2021-08-02T07:00:00.000Z",
+      "gain": "0.000005000050",
+      "offset": "0.008831",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0088",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2588",
+          "cadenceMs": 124
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5089",
+          "cadenceMs": 252
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7589",
+          "cadenceMs": 373
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0089",
+          "cadenceMs": 492
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2589",
+          "cadenceMs": 620
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5089",
+          "cadenceMs": 741
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7589",
+          "cadenceMs": 852
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0089",
+          "cadenceMs": 984
+        }
+      ]
+    },
+    {
+      "certNumber": 66,
+      "certId": "LC-0066",
+      "machineNumber": 66,
+      "machineCode": "M-066",
+      "gear": 3,
+      "issuedAtMs": 1631073600000,
+      "issuedAt": "2021-09-08T04:00:00.000Z",
+      "gain": "0.005001439260",
+      "offset": "0.049423",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0494",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1250.4092",
+          "cadenceMs": 128
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2500.7691",
+          "cadenceMs": 243
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3751.1289",
+          "cadenceMs": 376
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5001.4887",
+          "cadenceMs": 492
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6251.8485",
+          "cadenceMs": 609
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7502.2083",
+          "cadenceMs": 733
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8752.5681",
+          "cadenceMs": 854
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10002.9279",
+          "cadenceMs": 972
+        }
+      ]
+    },
+    {
+      "certNumber": 67,
+      "certId": "LC-0067",
+      "machineNumber": 67,
+      "machineCode": "M-067",
+      "gear": 3,
+      "issuedAtMs": 1634266800000,
+      "issuedAt": "2021-10-15T03:00:00.000Z",
+      "gain": "0.004996710566",
+      "offset": "-0.027623",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0276",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.1500",
+          "cadenceMs": 115
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2498.3277",
+          "cadenceMs": 223
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3747.5053",
+          "cadenceMs": 345
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4996.6829",
+          "cadenceMs": 456
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6245.8606",
+          "cadenceMs": 563
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7495.0382",
+          "cadenceMs": 671
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8744.2159",
+          "cadenceMs": 790
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9993.3935",
+          "cadenceMs": 903
+        }
+      ]
+    },
+    {
+      "certNumber": 68,
+      "certId": "LC-0068",
+      "machineNumber": 68,
+      "machineCode": "M-068",
+      "gear": 0,
+      "issuedAtMs": 1637467200000,
+      "issuedAt": "2021-11-21T04:00:00.000Z",
+      "gain": "0.000004983013",
+      "offset": "0.029893",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0299",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2756",
+          "cadenceMs": 133
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5214",
+          "cadenceMs": 253
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7672",
+          "cadenceMs": 368
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0129",
+          "cadenceMs": 485
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2587",
+          "cadenceMs": 611
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5044",
+          "cadenceMs": 732
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7502",
+          "cadenceMs": 853
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9959",
+          "cadenceMs": 971
+        }
+      ]
+    },
+    {
+      "certNumber": 69,
+      "certId": "LC-0069",
+      "machineNumber": 69,
+      "machineCode": "M-069",
+      "gear": 1,
+      "issuedAtMs": 1640671200000,
+      "issuedAt": "2021-12-28T06:00:00.000Z",
+      "gain": "0.000050087183",
+      "offset": "0.019442",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0194",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5412",
+          "cadenceMs": 104
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0630",
+          "cadenceMs": 209
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5848",
+          "cadenceMs": 309
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.1066",
+          "cadenceMs": 407
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.6284",
+          "cadenceMs": 508
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1502",
+          "cadenceMs": 615
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6720",
+          "cadenceMs": 708
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1938",
+          "cadenceMs": 815
+        }
+      ]
+    },
+    {
+      "certNumber": 70,
+      "certId": "LC-0070",
+      "machineNumber": 70,
+      "machineCode": "M-070",
+      "gear": 2,
+      "issuedAtMs": 1643860800000,
+      "issuedAt": "2022-02-03T04:00:00.000Z",
+      "gain": "0.000499064033",
+      "offset": "0.020722",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0207",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.7867",
+          "cadenceMs": 109
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.5527",
+          "cadenceMs": 212
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.3187",
+          "cadenceMs": 318
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.0848",
+          "cadenceMs": 420
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "623.8508",
+          "cadenceMs": 533
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "748.6168",
+          "cadenceMs": 633
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "873.3828",
+          "cadenceMs": 746
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "998.1488",
+          "cadenceMs": 849
+        }
+      ]
+    },
+    {
+      "certNumber": 71,
+      "certId": "LC-0071",
+      "machineNumber": 1,
+      "machineCode": "M-001",
+      "gear": 1,
+      "issuedAtMs": 1647043200000,
+      "issuedAt": "2022-03-12T00:00:00.000Z",
+      "gain": "0.000050110941",
+      "offset": "-0.044626",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0446",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4831",
+          "cadenceMs": 113
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0108",
+          "cadenceMs": 221
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5386",
+          "cadenceMs": 331
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0663",
+          "cadenceMs": 440
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5941",
+          "cadenceMs": 549
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1218",
+          "cadenceMs": 649
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6495",
+          "cadenceMs": 763
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1773",
+          "cadenceMs": 865
+        }
+      ]
+    },
+    {
+      "certNumber": 72,
+      "certId": "LC-0072",
+      "machineNumber": 2,
+      "machineCode": "M-002",
+      "gear": 3,
+      "issuedAtMs": 1650240000000,
+      "issuedAt": "2022-04-18T00:00:00.000Z",
+      "gain": "0.005004649461",
+      "offset": "-0.010474",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0105",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1251.1519",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2502.3143",
+          "cadenceMs": 226
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3753.4766",
+          "cadenceMs": 328
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5004.6390",
+          "cadenceMs": 431
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6255.8014",
+          "cadenceMs": 548
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7506.9637",
+          "cadenceMs": 652
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8758.1261",
+          "cadenceMs": 759
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10009.2884",
+          "cadenceMs": 863
+        }
+      ]
+    },
+    {
+      "certNumber": 73,
+      "certId": "LC-0073",
+      "machineNumber": 3,
+      "machineCode": "M-003",
+      "gear": 0,
+      "issuedAtMs": 1653440400000,
+      "issuedAt": "2022-05-25T01:00:00.000Z",
+      "gain": "0.000005016471",
+      "offset": "-0.037614",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0376",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2165",
+          "cadenceMs": 118
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4706",
+          "cadenceMs": 247
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7247",
+          "cadenceMs": 366
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9789",
+          "cadenceMs": 470
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2330",
+          "cadenceMs": 597
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4871",
+          "cadenceMs": 708
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7412",
+          "cadenceMs": 824
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9953",
+          "cadenceMs": 942
+        }
+      ]
+    },
+    {
+      "certNumber": 74,
+      "certId": "LC-0074",
+      "machineNumber": 4,
+      "machineCode": "M-004",
+      "gear": 2,
+      "issuedAtMs": 1656637200000,
+      "issuedAt": "2022-07-01T01:00:00.000Z",
+      "gain": "0.000500561419",
+      "offset": "0.027054",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0271",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.1674",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.3078",
+          "cadenceMs": 244
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.4481",
+          "cadenceMs": 353
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.5885",
+          "cadenceMs": 476
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "625.7288",
+          "cadenceMs": 585
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "750.8692",
+          "cadenceMs": 702
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "876.0095",
+          "cadenceMs": 819
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1001.1499",
+          "cadenceMs": 939
+        }
+      ]
+    },
+    {
+      "certNumber": 75,
+      "certId": "LC-0075",
+      "machineNumber": 5,
+      "machineCode": "M-005",
+      "gear": 3,
+      "issuedAtMs": 1659841200000,
+      "issuedAt": "2022-08-07T03:00:00.000Z",
+      "gain": "0.005002428151",
+      "offset": "0.001295",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0013",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1250.6083",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2501.2154",
+          "cadenceMs": 246
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3751.8224",
+          "cadenceMs": 363
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5002.4294",
+          "cadenceMs": 473
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6253.0365",
+          "cadenceMs": 593
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7503.6435",
+          "cadenceMs": 712
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8754.2506",
+          "cadenceMs": 827
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10004.8576",
+          "cadenceMs": 944
+        }
+      ]
+    },
+    {
+      "certNumber": 76,
+      "certId": "LC-0076",
+      "machineNumber": 6,
+      "machineCode": "M-006",
+      "gear": 3,
+      "issuedAtMs": 1663048800000,
+      "issuedAt": "2022-09-13T06:00:00.000Z",
+      "gain": "0.005008848270",
+      "offset": "0.038938",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0389",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1252.2510",
+          "cadenceMs": 111
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2504.4631",
+          "cadenceMs": 215
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3756.6751",
+          "cadenceMs": 313
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5008.8872",
+          "cadenceMs": 423
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6261.0993",
+          "cadenceMs": 529
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7513.3113",
+          "cadenceMs": 627
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8765.5234",
+          "cadenceMs": 726
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10017.7355",
+          "cadenceMs": 842
+        }
+      ]
+    },
+    {
+      "certNumber": 77,
+      "certId": "LC-0077",
+      "machineNumber": 7,
+      "machineCode": "M-007",
+      "gear": null,
+      "issuedAtMs": 1666238400000,
+      "issuedAt": "2022-10-20T04:00:00.000Z",
+      "gain": "0.000004974216",
+      "offset": "0.045376",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0454",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2889",
+          "cadenceMs": 120
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5325",
+          "cadenceMs": 227
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7760",
+          "cadenceMs": 342
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0196",
+          "cadenceMs": 465
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2631",
+          "cadenceMs": 570
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5067",
+          "cadenceMs": 679
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7503",
+          "cadenceMs": 801
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9938",
+          "cadenceMs": 907
+        }
+      ]
+    },
+    {
+      "certNumber": 78,
+      "certId": "LC-0078",
+      "machineNumber": 8,
+      "machineCode": "M-008",
+      "gear": 1,
+      "issuedAtMs": 1669442400000,
+      "issuedAt": "2022-11-26T06:00:00.000Z",
+      "gain": "0.000050053702",
+      "offset": "0.026887",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0269",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5403",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0537",
+          "cadenceMs": 229
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5672",
+          "cadenceMs": 333
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0806",
+          "cadenceMs": 446
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5940",
+          "cadenceMs": 555
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1074",
+          "cadenceMs": 651
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6209",
+          "cadenceMs": 759
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1343",
+          "cadenceMs": 868
+        }
+      ]
+    },
+    {
+      "certNumber": 79,
+      "certId": "LC-0079",
+      "machineNumber": 9,
+      "machineCode": "M-009",
+      "gear": 1,
+      "issuedAtMs": 1672632000000,
+      "issuedAt": "2023-01-02T04:00:00.000Z",
+      "gain": "0.000050087444",
+      "offset": "-0.005691",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0057",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5162",
+          "cadenceMs": 125
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0380",
+          "cadenceMs": 246
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5599",
+          "cadenceMs": 361
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0818",
+          "cadenceMs": 473
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.6036",
+          "cadenceMs": 593
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.1255",
+          "cadenceMs": 720
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.6473",
+          "cadenceMs": 831
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.1692",
+          "cadenceMs": 957
+        }
+      ]
+    },
+    {
+      "certNumber": 80,
+      "certId": "LC-0080",
+      "machineNumber": 10,
+      "machineCode": "M-010",
+      "gear": 1,
+      "issuedAtMs": 1675821600000,
+      "issuedAt": "2023-02-08T02:00:00.000Z",
+      "gain": "0.000049926579",
+      "offset": "-0.012113",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0121",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4695",
+          "cadenceMs": 113
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9512",
+          "cadenceMs": 213
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4328",
+          "cadenceMs": 324
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9145",
+          "cadenceMs": 419
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.3961",
+          "cadenceMs": 529
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.8778",
+          "cadenceMs": 626
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3594",
+          "cadenceMs": 729
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8410",
+          "cadenceMs": 841
+        }
+      ]
+    },
+    {
+      "certNumber": 81,
+      "certId": "LC-0081",
+      "machineNumber": 11,
+      "machineCode": "M-011",
+      "gear": 0,
+      "issuedAtMs": 1679036400000,
+      "issuedAt": "2023-03-17T07:00:00.000Z",
+      "gain": "0.000004975956",
+      "offset": "0.041274",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0413",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2853",
+          "cadenceMs": 112
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.5293",
+          "cadenceMs": 209
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7732",
+          "cadenceMs": 320
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5.0172",
+          "cadenceMs": 416
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2612",
+          "cadenceMs": 526
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5052",
+          "cadenceMs": 622
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7492",
+          "cadenceMs": 726
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9932",
+          "cadenceMs": 824
+        }
+      ]
+    },
+    {
+      "certNumber": 82,
+      "certId": "LC-0082",
+      "machineNumber": 12,
+      "machineCode": "M-012",
+      "gear": 0,
+      "issuedAtMs": 1682218800000,
+      "issuedAt": "2023-04-23T03:00:00.000Z",
+      "gain": "0.000004994966",
+      "offset": "-0.008724",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0087",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2400",
+          "cadenceMs": 126
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4888",
+          "cadenceMs": 238
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7375",
+          "cadenceMs": 345
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9862",
+          "cadenceMs": 461
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2350",
+          "cadenceMs": 572
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4837",
+          "cadenceMs": 690
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7325",
+          "cadenceMs": 807
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9812",
+          "cadenceMs": 921
+        }
+      ]
+    },
+    {
+      "certNumber": 83,
+      "certId": "LC-0083",
+      "machineNumber": 13,
+      "machineCode": "M-013",
+      "gear": 0,
+      "issuedAtMs": 1685419200000,
+      "issuedAt": "2023-05-30T04:00:00.000Z",
+      "gain": "0.000005014950",
+      "offset": "-0.019728",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0197",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2340",
+          "cadenceMs": 114
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4877",
+          "cadenceMs": 217
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7415",
+          "cadenceMs": 326
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9952",
+          "cadenceMs": 428
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2490",
+          "cadenceMs": 535
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.5027",
+          "cadenceMs": 642
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7564",
+          "cadenceMs": 753
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10.0102",
+          "cadenceMs": 865
+        }
+      ]
+    },
+    {
+      "certNumber": 84,
+      "certId": "LC-0084",
+      "machineNumber": 14,
+      "machineCode": "M-014",
+      "gear": 1,
+      "issuedAtMs": 1688626800000,
+      "issuedAt": "2023-07-06T07:00:00.000Z",
+      "gain": "0.000049903419",
+      "offset": "0.039461",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0395",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5153",
+          "cadenceMs": 117
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9912",
+          "cadenceMs": 219
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4670",
+          "cadenceMs": 328
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9429",
+          "cadenceMs": 437
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4187",
+          "cadenceMs": 544
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.8946",
+          "cadenceMs": 663
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3704",
+          "cadenceMs": 761
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8463",
+          "cadenceMs": 881
+        }
+      ]
+    },
+    {
+      "certNumber": 85,
+      "certId": "LC-0085",
+      "machineNumber": 15,
+      "machineCode": "M-015",
+      "gear": 3,
+      "issuedAtMs": 1691823600000,
+      "issuedAt": "2023-08-12T07:00:00.000Z",
+      "gain": "0.005006084883",
+      "offset": "0.014011",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0140",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1251.5352",
+          "cadenceMs": 118
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2503.0565",
+          "cadenceMs": 229
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3754.5777",
+          "cadenceMs": 328
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "5006.0989",
+          "cadenceMs": 434
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6257.6201",
+          "cadenceMs": 550
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7509.1413",
+          "cadenceMs": 652
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8760.6626",
+          "cadenceMs": 764
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "10012.1838",
+          "cadenceMs": 880
+        }
+      ]
+    },
+    {
+      "certNumber": 86,
+      "certId": "LC-0086",
+      "machineNumber": 16,
+      "machineCode": "M-016",
+      "gear": 1,
+      "issuedAtMs": 1694998800000,
+      "issuedAt": "2023-09-18T01:00:00.000Z",
+      "gain": "0.000049951935",
+      "offset": "0.001263",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0013",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4892",
+          "cadenceMs": 127
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9772",
+          "cadenceMs": 232
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4652",
+          "cadenceMs": 341
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9532",
+          "cadenceMs": 454
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4412",
+          "cadenceMs": 567
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9292",
+          "cadenceMs": 690
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.4171",
+          "cadenceMs": 799
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.9051",
+          "cadenceMs": 909
+        }
+      ]
+    },
+    {
+      "certNumber": 87,
+      "certId": "LC-0087",
+      "machineNumber": 17,
+      "machineCode": "M-017",
+      "gear": 2,
+      "issuedAtMs": 1698213600000,
+      "issuedAt": "2023-10-25T06:00:00.000Z",
+      "gain": "0.000499941678",
+      "offset": "-0.024835",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0248",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.9606",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.9460",
+          "cadenceMs": 231
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.9314",
+          "cadenceMs": 340
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.9168",
+          "cadenceMs": 451
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.9023",
+          "cadenceMs": 569
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "749.8877",
+          "cadenceMs": 684
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "874.8731",
+          "cadenceMs": 792
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "999.8585",
+          "cadenceMs": 907
+        }
+      ]
+    },
+    {
+      "certNumber": 88,
+      "certId": "LC-0088",
+      "machineNumber": 18,
+      "machineCode": "M-018",
+      "gear": 2,
+      "issuedAtMs": 1701406800000,
+      "issuedAt": "2023-12-01T05:00:00.000Z",
+      "gain": "0.000500014418",
+      "offset": "0.019231",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0192",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.0228",
+          "cadenceMs": 122
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.0264",
+          "cadenceMs": 221
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.0300",
+          "cadenceMs": 334
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.0336",
+          "cadenceMs": 448
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "625.0373",
+          "cadenceMs": 548
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "750.0409",
+          "cadenceMs": 669
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "875.0445",
+          "cadenceMs": 772
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1000.0481",
+          "cadenceMs": 883
+        }
+      ]
+    },
+    {
+      "certNumber": 89,
+      "certId": "LC-0089",
+      "machineNumber": 19,
+      "machineCode": "M-019",
+      "gear": 0,
+      "issuedAtMs": 1704600000000,
+      "issuedAt": "2024-01-07T04:00:00.000Z",
+      "gain": "0.000005005896",
+      "offset": "-0.029756",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0298",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2217",
+          "cadenceMs": 111
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4732",
+          "cadenceMs": 204
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7247",
+          "cadenceMs": 315
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9761",
+          "cadenceMs": 412
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2276",
+          "cadenceMs": 517
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4791",
+          "cadenceMs": 624
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7306",
+          "cadenceMs": 725
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9820",
+          "cadenceMs": 827
+        }
+      ]
+    },
+    {
+      "certNumber": 90,
+      "certId": "LC-0090",
+      "machineNumber": 20,
+      "machineCode": "M-020",
+      "gear": 3,
+      "issuedAtMs": 1707800400000,
+      "issuedAt": "2024-02-13T05:00:00.000Z",
+      "gain": "0.004993469386",
+      "offset": "0.027527",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0275",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.3949",
+          "cadenceMs": 114
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2496.7622",
+          "cadenceMs": 220
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3745.1296",
+          "cadenceMs": 323
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4993.4969",
+          "cadenceMs": 430
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6241.8643",
+          "cadenceMs": 537
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7490.2316",
+          "cadenceMs": 639
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8738.5990",
+          "cadenceMs": 746
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9986.9663",
+          "cadenceMs": 852
+        }
+      ]
+    },
+    {
+      "certNumber": 91,
+      "certId": "LC-0091",
+      "machineNumber": 21,
+      "machineCode": "M-021",
+      "gear": null,
+      "issuedAtMs": 1710986400000,
+      "issuedAt": "2024-03-21T02:00:00.000Z",
+      "gain": "0.000049934583",
+      "offset": "0.014075",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0141",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.4977",
+          "cadenceMs": 116
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "24.9814",
+          "cadenceMs": 227
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.4650",
+          "cadenceMs": 326
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "49.9487",
+          "cadenceMs": 432
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.4323",
+          "cadenceMs": 547
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "74.9159",
+          "cadenceMs": 653
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.3996",
+          "cadenceMs": 761
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "99.8832",
+          "cadenceMs": 861
+        }
+      ]
+    },
+    {
+      "certNumber": 92,
+      "certId": "LC-0092",
+      "machineNumber": 22,
+      "machineCode": "M-022",
+      "gear": 3,
+      "issuedAtMs": 1714190400000,
+      "issuedAt": "2024-04-27T04:00:00.000Z",
+      "gain": "0.004990353899",
+      "offset": "-0.039205",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0392",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1247.5493",
+          "cadenceMs": 126
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2495.1377",
+          "cadenceMs": 251
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3742.7262",
+          "cadenceMs": 371
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4990.3147",
+          "cadenceMs": 480
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6237.9032",
+          "cadenceMs": 604
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7485.4916",
+          "cadenceMs": 731
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8733.0801",
+          "cadenceMs": 842
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9980.6686",
+          "cadenceMs": 960
+        }
+      ]
+    },
+    {
+      "certNumber": 93,
+      "certId": "LC-0093",
+      "machineNumber": 23,
+      "machineCode": "M-023",
+      "gear": 0,
+      "issuedAtMs": 1717383600000,
+      "issuedAt": "2024-06-03T03:00:00.000Z",
+      "gain": "0.000005005647",
+      "offset": "-0.015801",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0158",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1.2356",
+          "cadenceMs": 118
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2.4870",
+          "cadenceMs": 222
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3.7384",
+          "cadenceMs": 318
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4.9898",
+          "cadenceMs": 427
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6.2413",
+          "cadenceMs": 537
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7.4927",
+          "cadenceMs": 641
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8.7441",
+          "cadenceMs": 744
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9.9955",
+          "cadenceMs": 843
+        }
+      ]
+    },
+    {
+      "certNumber": 94,
+      "certId": "LC-0094",
+      "machineNumber": 24,
+      "machineCode": "M-024",
+      "gear": 2,
+      "issuedAtMs": 1720569600000,
+      "issuedAt": "2024-07-10T00:00:00.000Z",
+      "gain": "0.000501003538",
+      "offset": "-0.023753",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0238",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.2271",
+          "cadenceMs": 130
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.4780",
+          "cadenceMs": 240
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.7289",
+          "cadenceMs": 361
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.9798",
+          "cadenceMs": 475
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "626.2307",
+          "cadenceMs": 596
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "751.4816",
+          "cadenceMs": 705
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "876.7324",
+          "cadenceMs": 822
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1001.9833",
+          "cadenceMs": 938
+        }
+      ]
+    },
+    {
+      "certNumber": 95,
+      "certId": "LC-0095",
+      "machineNumber": 25,
+      "machineCode": "M-025",
+      "gear": 2,
+      "issuedAtMs": 1723784400000,
+      "issuedAt": "2024-08-16T05:00:00.000Z",
+      "gain": "0.000500762902",
+      "offset": "0.047999",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0480",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "125.2387",
+          "cadenceMs": 112
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "250.4294",
+          "cadenceMs": 228
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "375.6202",
+          "cadenceMs": 340
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "500.8109",
+          "cadenceMs": 443
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "626.0016",
+          "cadenceMs": 561
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "751.1924",
+          "cadenceMs": 667
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "876.3831",
+          "cadenceMs": 784
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "1001.5738",
+          "cadenceMs": 896
+        }
+      ]
+    },
+    {
+      "certNumber": 96,
+      "certId": "LC-0096",
+      "machineNumber": 26,
+      "machineCode": "M-026",
+      "gear": 3,
+      "issuedAtMs": 1726984800000,
+      "issuedAt": "2024-09-22T06:00:00.000Z",
+      "gain": "0.004992015786",
+      "offset": "0.018823",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0188",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1248.0228",
+          "cadenceMs": 116
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2496.0267",
+          "cadenceMs": 229
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3744.0307",
+          "cadenceMs": 332
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4992.0346",
+          "cadenceMs": 441
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6240.0386",
+          "cadenceMs": 543
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7488.0425",
+          "cadenceMs": 663
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8736.0464",
+          "cadenceMs": 767
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9984.0504",
+          "cadenceMs": 874
+        }
+      ]
+    },
+    {
+      "certNumber": 97,
+      "certId": "LC-0097",
+      "machineNumber": 27,
+      "machineCode": "M-027",
+      "gear": 2,
+      "issuedAtMs": 1730163600000,
+      "issuedAt": "2024-10-29T01:00:00.000Z",
+      "gain": "0.000499760874",
+      "offset": "-0.006154",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0062",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.9341",
+          "cadenceMs": 116
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.8743",
+          "cadenceMs": 215
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.8145",
+          "cadenceMs": 312
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.7547",
+          "cadenceMs": 419
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.6949",
+          "cadenceMs": 525
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "749.6352",
+          "cadenceMs": 625
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "874.5754",
+          "cadenceMs": 726
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "999.5156",
+          "cadenceMs": 829
+        }
+      ]
+    },
+    {
+      "certNumber": 98,
+      "certId": "LC-0098",
+      "machineNumber": 28,
+      "machineCode": "M-028",
+      "gear": 3,
+      "issuedAtMs": 1733371200000,
+      "issuedAt": "2024-12-05T04:00:00.000Z",
+      "gain": "0.004996440600",
+      "offset": "-0.023292",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0233",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "1249.0869",
+          "cadenceMs": 123
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "2498.1970",
+          "cadenceMs": 238
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "3747.3072",
+          "cadenceMs": 347
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "4996.4173",
+          "cadenceMs": 458
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "6245.5275",
+          "cadenceMs": 583
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "7494.6376",
+          "cadenceMs": 690
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "8743.7478",
+          "cadenceMs": 804
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "9992.8579",
+          "cadenceMs": 915
+        }
+      ]
+    },
+    {
+      "certNumber": 99,
+      "certId": "LC-0099",
+      "machineNumber": 29,
+      "machineCode": "M-029",
+      "gear": 1,
+      "issuedAtMs": 1736578800000,
+      "issuedAt": "2025-01-11T07:00:00.000Z",
+      "gain": "0.000050023597",
+      "offset": "0.034106",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "0.0341",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "12.5400",
+          "cadenceMs": 113
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "25.0459",
+          "cadenceMs": 226
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "37.5518",
+          "cadenceMs": 333
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "50.0577",
+          "cadenceMs": 443
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "62.5636",
+          "cadenceMs": 558
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "75.0695",
+          "cadenceMs": 668
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "87.5754",
+          "cadenceMs": 780
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "100.0813",
+          "cadenceMs": 890
+        }
+      ]
+    },
+    {
+      "certNumber": 100,
+      "certId": "LC-0100",
+      "machineNumber": 30,
+      "machineCode": "M-030",
+      "gear": 2,
+      "issuedAtMs": 1739757600000,
+      "issuedAt": "2025-02-17T02:00:00.000Z",
+      "gain": "0.000499707453",
+      "offset": "-0.040675",
+      "measured": [
+        {
+          "step": 0,
+          "raw": 0,
+          "standard": "-0.0407",
+          "cadenceMs": 0
+        },
+        {
+          "step": 1,
+          "raw": 250000,
+          "standard": "124.8862",
+          "cadenceMs": 119
+        },
+        {
+          "step": 2,
+          "raw": 500000,
+          "standard": "249.8131",
+          "cadenceMs": 225
+        },
+        {
+          "step": 3,
+          "raw": 750000,
+          "standard": "374.7399",
+          "cadenceMs": 329
+        },
+        {
+          "step": 4,
+          "raw": 1000000,
+          "standard": "499.6668",
+          "cadenceMs": 430
+        },
+        {
+          "step": 5,
+          "raw": 1250000,
+          "standard": "624.5936",
+          "cadenceMs": 534
+        },
+        {
+          "step": 6,
+          "raw": 1500000,
+          "standard": "749.5205",
+          "cadenceMs": 652
+        },
+        {
+          "step": 7,
+          "raw": 1750000,
+          "standard": "874.4474",
+          "cadenceMs": 750
+        },
+        {
+          "step": 8,
+          "raw": 2000000,
+          "standard": "999.3742",
+          "cadenceMs": 860
+        }
+      ]
+    }
+  ]
+}

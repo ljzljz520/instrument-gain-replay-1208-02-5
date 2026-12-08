@@ -10,6 +10,7 @@ export const FrameType = Object.freeze({
   RANGE_EVENT: 2,
   CAL_CHUNK: 3,
   HEARTBEAT: 4,
+  LEGACY_CERT_CHUNK: 5,
 });
 
 export const Flag = Object.freeze({
