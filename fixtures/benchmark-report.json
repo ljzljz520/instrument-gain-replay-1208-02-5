@@ -1,0 +1,84 @@
+{
+  "schema": "gain-replay/benchmark-report/v1",
+  "startedAt": "2026-12-08T19:28:40.470Z",
+  "environment": {
+    "node": "v22.23.4",
+    "platform": "linux",
+    "arch": "arm64",
+    "logicalCpus": 10,
+    "affinity": "0,1"
+  },
+  "thresholdP99Ms": 85,
+  "modes": {
+    "byte": {
+      "mode": "byte",
+      "plannedDurationMs": 600000,
+      "elapsedMs": 704470.347819,
+      "thresholdP99Ms": 85,
+      "latency": {
+        "count": 598,
+        "mean": 12.072839831105648,
+        "p50": 15.703957999998238,
+        "p95": 18.835041999991518,
+        "p99": 28.706375000067055,
+        "max": 179.39904200006276
+      },
+      "passed": true,
+      "load": {
+        "bytesFed": 27948836,
+        "byteFeedCalls": 27948836,
+        "burstCount": 0,
+        "burstBytes": 0,
+        "tailBytes": 0,
+        "frames": 962990,
+        "samples": 960000,
+        "switches": 598,
+        "calibrationEvents": 598,
+        "pendingCalChunks": 0,
+        "corruptFrames": 0,
+        "protocolErrors": 0
+      },
+      "renderer": {
+        "framePaints": 30216,
+        "lastCardHtmlLength": 357,
+        "visibleCalibrations": 8
+      }
+    },
+    "burst": {
+      "mode": "burst",
+      "plannedDurationMs": 600000,
+      "elapsedMs": 698894.0755299999,
+      "thresholdP99Ms": 85,
+      "latency": {
+        "count": 598,
+        "mean": 16.508377406355827,
+        "p50": 15.076417000032961,
+        "p95": 26.543832999886945,
+        "p99": 62.9246249999851,
+        "max": 174.25929100019857
+      },
+      "passed": true,
+      "load": {
+        "bytesFed": 27948836,
+        "byteFeedCalls": 0,
+        "burstCount": 852,
+        "burstBytes": 27918336,
+        "tailBytes": 30500,
+        "frames": 962990,
+        "samples": 960000,
+        "switches": 598,
+        "calibrationEvents": 598,
+        "pendingCalChunks": 0,
+        "corruptFrames": 0,
+        "protocolErrors": 0
+      },
+      "renderer": {
+        "framePaints": 853,
+        "lastCardHtmlLength": 357,
+        "visibleCalibrations": 8
+      }
+    }
+  },
+  "finishedAt": "2026-12-08T19:52:03.852Z",
+  "passed": true
+}

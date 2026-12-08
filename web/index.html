@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多仪器增益回放窗</title>
+  <link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">GR</div>
+        <div>
+          <h1>多仪器增益回放窗</h1>
+          <p>并列原始读数、当时档位与校准后刻度；定位换档生效的第一个点</p>
+        </div>
+      </div>
+      <div class="status-pills" aria-live="polite">
+        <span id="streamStatus" class="pill status-idle">初始化</span>
+        <span id="frameStats" class="pill">帧 0 · 样本 0</span>
+        <span id="latencyPill" class="pill latency-unknown">刻度可见 P99 —</span>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="回放控制">
+      <label class="field">
+        <span>回放场景</span>
+        <select id="groupSelect" aria-label="选择阶梯组或延迟演示"></select>
+      </label>
+      <button id="playPauseBtn" class="btn primary" type="button">暂停</button>
+      <button id="stepBackBtn" class="btn" type="button" title="移动到上一条记录">上一点</button>
+      <button id="stepForwardBtn" class="btn" type="button" title="移动到下一条记录">下一点</button>
+      <label class="field speed-field">
+        <span>速度</span>
+        <select id="speedSelect" aria-label="回放速度">
+          <option value="0.25">0.25×</option>
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="2">2×</option>
+          <option value="4">4×</option>
+          <option value="8">8×</option>
+        </select>
+      </label>
+      <button id="locateSwitchBtn" class="btn accent" type="button">定位同秒换档首点</button>
+      <button id="liveDemoBtn" class="btn warn" type="button">运行延迟声明演示</button>
+      <button id="reloadBtn" class="btn ghost" type="button">重新载入</button>
+      <div class="toolbar-spacer"></div>
+      <span id="cursorClock" class="clock">00:00.000</span>
+    </section>
+
+    <section class="accuracy-bar" aria-label="25组阶梯精度校验">
+      <div class="accuracy-summary">
+        <strong>25 组标准阶梯</strong>
+        <span id="accuracySummary">正在浏览器内复算…</span>
+      </div>
+      <div id="accuracyGroups" class="accuracy-chips"></div>
+    </section>
+
+    <main class="workspace">
+      <section class="cards-grid" id="instrumentCards" aria-label="每台仪器的并列读数">
+        <article class="instrument-card" id="card-1" style="--accent:#38bdf8">
+          <header class="card-head">
+            <span class="instrument-dot" aria-hidden="true"></span>
+            <div class="instrument-title">
+              <h2>仪器 A</h2>
+              <p>INS-A · 同步换档台</p>
+            </div>
+            <span class="gear-badge" id="gear-badge-1">G—</span>
+          </header>
+          <div class="scale-readout">
+            <span id="scale-value-1">—</span>
+            <small id="scale-unit-1">V</small>
+          </div>
+          <dl class="reading-grid">
+            <div><dt>原始读数</dt><dd id="raw-value-1">—</dd></div>
+            <div><dt>当时档位</dt><dd id="gear-text-1">—</dd></div>
+            <div><dt>刻度来源</dt><dd id="scale-source-1">等待数据</dd></div>
+            <div><dt>校准版本</dt><dd id="cal-version-1">v0</dd></div>
+          </dl>
+          <footer class="card-foot">
+            <span id="card-status-1" class="card-status">等待回放</span>
+            <button class="btn tiny" type="button" data-locate-instrument="1">定位 A 首点</button>
+          </footer>
+        </article>
+
+        <article class="instrument-card" id="card-2" style="--accent:#f59e0b">
+          <header class="card-head">
+            <span class="instrument-dot" aria-hidden="true"></span>
+            <div class="instrument-title">
+              <h2>仪器 B</h2>
+              <p>INS-B · 同步换档台</p>
+            </div>
+            <span class="gear-badge" id="gear-badge-2">G—</span>
+          </header>
+          <div class="scale-readout">
+            <span id="scale-value-2">—</span>
+            <small id="scale-unit-2">V</small>
+          </div>
+          <dl class="reading-grid">
+            <div><dt>原始读数</dt><dd id="raw-value-2">—</dd></div>
+            <div><dt>当时档位</dt><dd id="gear-text-2">—</dd></div>
+            <div><dt>刻度来源</dt><dd id="scale-source-2">等待数据</dd></div>
+            <div><dt>校准版本</dt><dd id="cal-version-2">v0</dd></div>
+          </dl>
+          <footer class="card-foot">
+            <span id="card-status-2" class="card-status">等待回放</span>
+            <button class="btn tiny" type="button" data-locate-instrument="2">定位 B 首点</button>
+          </footer>
+        </article>
+      </section>
+
+      <section class="timeline-panel panel">
+        <div class="panel-head">
+          <h2>共享时间轴 · 换档生效首点</h2>
+          <div class="legend">
+            <span><i class="legend-dot a"></i>仪器 A 首点</span>
+            <span><i class="legend-dot b"></i>仪器 B 首点</span>
+            <span><i class="legend-line"></i>播放头</span>
+          </div>
+        </div>
+        <div id="timeline" class="timeline" role="slider" tabindex="0" aria-label="回放时间轴" aria-valuemin="0" aria-valuemax="100">
+          <div id="timelineTicks" class="timeline-ticks"></div>
+          <div id="timelineMarkers" class="timeline-markers"></div>
+          <div id="playhead" class="playhead"></div>
+        </div>
+        <div id="switchList" class="switch-list"></div>
+      </section>
+
+      <div class="lower-grid">
+        <section class="table-panel panel">
+          <div class="panel-head">
+            <h2>并列回放记录</h2>
+            <span id="rowCount" class="muted"></span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th rowspan="2">回放时间</th>
+                  <th colspan="3" class="group-head-a">仪器 A</th>
+                  <th colspan="3" class="group-head-b">仪器 B</th>
+                  <th rowspan="2">换档首点</th>
+                </tr>
+                <tr>
+                  <th>原始读数</th>
+                  <th>当时档位</th>
+                  <th>校准刻度</th>
+                  <th>原始读数</th>
+                  <th>当时档位</th>
+                  <th>校准刻度</th>
+                </tr>
+              </thead>
+              <tbody id="rowsBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <aside class="side-column">
+          <section class="panel log-panel">
+            <div class="panel-head">
+              <h2>校准声明收齐记录</h2>
+              <span id="calCount" class="muted">0</span>
+            </div>
+            <div id="calLog" class="log" aria-live="polite"></div>
+          </section>
+
+          <section class="panel latency-panel">
+            <div class="panel-head">
+              <h2>收齐 → 刻度可见</h2>
+            </div>
+            <div class="latency-grid">
+              <div><span>P50</span><strong id="lat-p50">—</strong></div>
+              <div><span>P95</span><strong id="lat-p95">—</strong></div>
+              <div class="p99"><span>P99</span><strong id="lat-p99">—</strong></div>
+              <div><span>最大值</span><strong id="lat-max">—</strong></div>
+            </div>
+            <p class="hint">页面通过 requestAnimationFrame 批量提交卡片；点击“运行延迟声明演示”可查看浏览器内 P99。双核绑核、逐字节与 32KiB 突发各 10 分钟的独立压测结果如下。</p>
+            <div id="soakReport" class="soak-report" aria-live="polite">10 分钟双模式压测报告尚未生成；可运行 <code>npm run bench:soak</code>。</div>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>协议：GR v1 · CRC32 · 校准分片重组</span>
+      <span>精度向量：25 组 × 4 档 × 9 级阶梯 · 换档前后误差 ≤ 0.01 单位</span>
+    </footer>
+  </div>
+
+  <script type="module" src="/web/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "gain-replay-window",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-instrument gain range replay window with streaming calibration and latency benchmarks",
+  "scripts": {
+    "start": "node server.mjs",
+    "generate:fixtures": "node tools/generate-fixtures.mjs",
+    "test": "node --test tests/*.test.js",
+    "bench:smoke": "node tools/benchmark-latency.mjs --duration-ms 5000 --mode all",
+    "verify:browser": "node tools/verify-browser.mjs",
+    "bench:byte": "BENCH_AFFINITY=0,1 taskset -c 0,1 node tools/benchmark-latency.mjs --duration-ms 600000 --mode byte",
+    "bench:burst": "BENCH_AFFINITY=0,1 taskset -c 0,1 node tools/benchmark-latency.mjs --duration-ms 600000 --mode burst",
+    "bench:soak": "BENCH_AFFINITY=0,1 taskset -c 0,1 node tools/benchmark-latency.mjs --duration-ms 600000 --mode all --output fixtures/benchmark-report.json"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
